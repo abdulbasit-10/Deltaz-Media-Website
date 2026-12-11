@@ -1,289 +1,180 @@
-import heroOne from "../../assets/Hero 1.png";
-import heroTwo from "../../assets/Hero 2.png";
-import heroThree from "../../assets/Hero 3.png";
-import cardIcon from "../../assets/Icon for hero with image.png";
-import rocketIcon from "../../assets/Rocket shape icon.png";
+import heroImage from "../../assets/Image for why choose us.png";
 
-const cards = [
-  {
-    title: ["Your Marketing Shouldn’t", "Be One More Thing."],
-    description: [
-      "Then there is marketing.",
-      "One team handles social media.",
-      "Another runs the ads.",
-    ],
-    image: heroOne,
-    alt: "A team discussing marketing around a laptop",
-    light: false,
-  },
-  {
-    title: ["Deltaz Media was built to", "make that simpler."],
-    description: [
-      "We are a digital marketing agency",
-      "focused on helping ambitious",
-      "businesses build visibility, earn trust.",
-    ],
-    image: heroTwo,
-    alt: "A team planning their business strategy",
-    light: true,
-  },
-  {
-    title: ["Making the right marketing", "work together is."],
-    description: [
-      "And somehow, you’re still the",
-      "one trying to figure out whether",
-      "any of it is actually moving the business.",
-    ],
-    image: heroThree,
-    alt: "Marketing analytics displayed on a laptop",
-    light: false,
-  },
+const principles = [
+  { title: "Strategy", icon: "strategy" },
+  { title: "Creativity", icon: "creativity" },
+  { title: "Technology", icon: "technology" },
+  { title: "Execution", icon: "execution" },
 ];
+
+function PrincipleIcon({ name }) {
+  const iconPaths = {
+    strategy: (
+      <>
+        <path d="M4 17V9" />
+        <path d="M9 17V5" />
+        <path d="M14 17v-6" />
+        <path d="M3 19h12" />
+      </>
+    ),
+    creativity: (
+      <>
+        <path d="m10 2 2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" />
+        <path d="m17 14 1.2 2.8L21 18l-2.8 1.2L17 22l-1.2-2.8L13 18l2.8-1.2L17 14Z" />
+      </>
+    ),
+    technology: (
+      <>
+        <path d="m8 7-5 5 5 5" />
+        <path d="m16 7 5 5-5 5" />
+        <path d="m14 4-4 16" />
+      </>
+    ),
+    execution: (
+      <path d="m4 12 5 5L20 6" />
+    ),
+  };
+
+  return (
+    <svg
+      aria-hidden="true"
+      className="h-[22px] w-[22px]"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.7"
+      viewBox="0 0 24 24"
+    >
+      {iconPaths[name]}
+    </svg>
+  );
+}
 
 function AboutHero() {
   return (
     <section
       aria-labelledby="about-hero-heading"
       className="
-        relative isolate overflow-hidden
-        bg-[#032D31]
-        px-5 pt-7
-        font-['Outfit']
-        text-white
-        sm:px-8 sm:pt-[36px]
-        lg:min-h-[560px]
+        relative isolate flex min-h-[637px] flex-col overflow-hidden
+        bg-[#032D31] px-5 pb-12 pt-14 text-white
+        sm:px-8
+        lg:px-0 lg:pb-[80px] lg:pt-[91px]
       "
     >
-      {/* Light background behind the bottom of the cards */}
+      <img
+        src={heroImage}
+        alt=""
+        aria-hidden="true"
+        className="absolute inset-0 -z-20 h-full w-full object-cover object-center opacity-60"
+      />
       <div
         aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          inset-x-0 bottom-0 -z-10
-          h-[24px]
-          bg-[#EAF5F6]
-          sm:h-[36px]
-        "
-      />
-
-      {/* Decorative dots */}
-      <div
-        aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          left-6 top-6 -z-10
-          h-[85px] w-[95px]
-          opacity-55
-          [background-image:radial-gradient(circle,#238792_2px,transparent_3px)]
-          [background-size:15px_14px]
-        "
-      />
-
-      <span
-        aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          left-[6%] top-[60%] -z-10
-          h-[14px] w-[14px]
-          rounded-full
-          bg-[#B5D8D6]/50
-          blur-[3px]
-        "
+        className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(3,45,49,0.94)_0%,rgba(3,45,49,0.84)_52%,rgba(3,45,49,0.88)_100%)]"
       />
 
       <div
-        className="mx-auto w-full max-w-[1000px]"
+        className="
+          relative mx-auto flex w-full flex-1 flex-col gap-10
+          lg:mx-0 lg:ml-[5.55vw] lg:mr-[3.6vw] lg:grid
+          lg:w-auto lg:grid-cols-[minmax(0,1fr)_minmax(300px,394px)] lg:gap-0
+        "
       >
-        {/* Heading and introduction */}
-        <div
-          className="flex flex-col items-center text-center"
-        >
-          <div
-            className="
-              inline-flex items-center gap-[7px]
-              rounded-full
-              border border-[#28575C]
-              bg-[#0A363B]
-              px-4 py-[5px]
-              text-[10px] font-medium
-              text-[#14B6C5]
-            "
-          >
-            <img
-              src={rocketIcon}
-              alt=""
-              aria-hidden="true"
-              className="h-[11px] w-[11px] object-contain"
-            />
-
-            <span>Why Choose Us</span>
-          </div>
+        <div className="flex flex-col lg:min-h-[368px] lg:pr-8">
+          <p className="text-[13px] font-semibold leading-5 text-[#08C3C2]">
+            About Deltaz Media
+          </p>
 
           <h1
             id="about-hero-heading"
             className="
-              mt-[14px] max-w-[800px]
-              font-['Manrope']
-              text-[32px] font-extrabold
-              leading-[1.15] tracking-[-0.04em]
-              sm:text-[42px]
-              lg:text-[44px]
+              mt-1 max-w-[780px] font-['Manrope'] text-[34px] font-extrabold
+              leading-[1.2] tracking-[-0.045em]
+              sm:text-[40px] sm:leading-[1.18]
+              lg:text-[70px] lg:leading-[1.3]
             "
           >
-            Your Business Has Enough
-            <br
-              className="hidden sm:block"
-            />{" "}
-            to Manage.
+            Bringing <span className="text-[#10A6B1]">Clarity</span> to Your
+            <br className="hidden sm:block" /> Digital Presence
           </h1>
 
-          <p
-            className="
-              mt-[20px] max-w-[560px]
-              text-[13px] leading-[1.35]
-              text-[#AFC6C8]
-              sm:text-[13px]
-            "
-          >
-            Running a business already means making decisions about
-            <br
-              className="hidden sm:block"
-            />{" "}
-            people, operations,
-            <br
-              className="hidden sm:block"
-            />{" "}
-            clients, revenue, and what comes next.
-          </p>
+          <div className="mt-16 max-w-[914px] space-y-2 text-[16px] leading-[1.45] text-[#D4E1E2]">
+            <p>
+              Deltaz Media is a UAE-based digital marketing and creative agency
+              helping ambitious businesses build stronger brands, connect with
+              the right audiences, and create meaningful growth opportunities.
+            </p>
+            <p className="text-[#B9CCCE]">
+              We bring strategy, creativity, technology, and execution together
+              to make digital marketing simpler, smarter, and more effective for
+              the businesses we work with.
+            </p>
+          </div>
         </div>
 
-        {/* Introduction cards */}
         <div
+          aria-label="Our capabilities"
           className="
-            mt-7 grid grid-cols-1 gap-5
-            sm:mt-[34px]
-            md:grid-cols-3 md:gap-[18px]
+            grid h-[298px] w-full grid-cols-2 gap-3 rounded-[22px]
+            border border-[#487176]/60 bg-[#062B2F]/75 p-3
+            shadow-[0_12px_36px_rgba(0,0,0,0.18)] backdrop-blur-sm
+            sm:max-w-[394px] sm:p-4
+            lg:mt-[53px] lg:h-[298px] lg:w-[394px] lg:p-3
           "
         >
-          {cards.map((card) => (
-            <article
-              key={card.title[0]}
-              className={`
-                relative flex min-w-0 flex-col
-                overflow-hidden rounded-[8px]
-                ${
-                  card.light
-                    ? "bg-white text-[#008D9A]"
-                    : "bg-[linear-gradient(to_bottom,#0795A2_0%,#06434A_100%)] text-white"
-                }
-              `}
+          {principles.map((principle) => (
+            <div
+              key={principle.title}
+              className="
+                flex min-h-0 flex-col items-start justify-center gap-2
+                rounded-[14px] border border-white/[0.025]
+                bg-[#153D42]/90 px-3 py-2
+                sm:px-4
+              "
             >
-              <div
-                className="flex-1 px-[18px] pb-[20px] pt-[18px]"
-              >
-                <h2
-                  className="
-                    max-w-[260px]
-                    text-[15px] font-semibold
-                    leading-[1.2] tracking-[-0.02em]
-                    lg:text-[16px]
-                  "
-                >
-                  {card.title.map((line, index) => (
-                    <span
-                      key={line}
-                    >
-                      {index > 0 && <br />}
-                      {line}
-                    </span>
-                  ))}
-                </h2>
-
-                <p
-                  className={`
-                    mt-[16px]
-                    text-[12px] font-normal leading-[1.25]
-                    lg:text-[13px]
-                    ${
-                      card.light
-                        ? "text-[#278D98]"
-                        : "text-[#C0E0E3]"
-                    }
-                  `}
-                >
-                  {card.description.map((line, index) => (
-                    <span
-                      key={line}
-                    >
-                      {index > 0 && <br />}
-                      {line}
-                    </span>
-                  ))}
-                </p>
-              </div>
-
-              <div
-                className="relative ml-[18px] lg:ml-[34px]"
-              >
-                <img
-                  src={card.image}
-                  alt={card.alt}
-                  className="
-                    block aspect-[1.7] w-full
-                    object-cover object-center
-                  "
-                />
-
-                {/* Corner icon */}
-                <span
-                  aria-hidden="true"
-                  className={`
-                    absolute bottom-0 right-0
-                    flex h-[58px] w-[58px]
-                    items-center justify-center
-                    rounded-tl-[30px]
-                    pl-[4px] pt-[4px]
-                    ${card.light ? "bg-white" : "bg-[#06434A]"}
-                  `}
-                >
-                  <span
-                    className={`
-                      flex h-[42px] w-[42px]
-                      items-center justify-center
-                      rounded-full border
-                      ${
-                        card.light
-                          ? "border-[#8CC5CA]"
-                          : "border-[#8CC5CA]/70"
-                      }
-                    `}
-                  >
-                    <span
-                      className={`
-                        block h-[26px] w-[26px]
-                        ${
-                          card.light
-                            ? "bg-[#007D87]"
-                            : "bg-white"
-                        }
-                      `}
-                      style={{
-                        WebkitMaskImage: `url("${cardIcon}")`,
-                        WebkitMaskRepeat: "no-repeat",
-                        WebkitMaskPosition: "center",
-                        WebkitMaskSize: "contain",
-                        maskImage: `url("${cardIcon}")`,
-                        maskRepeat: "no-repeat",
-                        maskPosition: "center",
-                        maskSize: "contain",
-                      }}
-                    />
-                  </span>
-                </span>
-              </div>
-            </article>
+              <span className="flex h-[40px] w-[40px] items-center justify-center rounded-[9px] bg-[#1C5960]/75 text-[#35D2D1] ">
+                <PrincipleIcon name={principle.icon} />
+              </span>
+              <span className="text-[18px] mt-2 font-medium leading-4 text-white">
+                {principle.title}
+              </span>
+            </div>
           ))}
         </div>
+      </div>
+
+      <div
+        className="
+          relative mx-auto mt-10 flex min-h-[64px] w-full max-w-[1280px]
+          items-center gap-4 rounded-[18px] border-2 border-[#426B70]/70
+          bg-[#032D31]/65 px-4 py-4 text-[12px] leading-5
+          text-white backdrop-blur-sm
+          sm:px-6
+          lg:mt-14 lg:min-h-[84px] lg:px-7
+        "
+      >
+        <span className="flex h-[34px] w-[34px] shrink-0 items-center justify-center rounded-full border border-[#2B7378] bg-[#0A4145] text-[#2AD0CE]">
+          <svg
+            aria-hidden="true"
+            className="h-[18px] w-[18px]"
+            fill="none"
+            stroke="currentColor"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            strokeWidth="1.7"
+            viewBox="0 0 24 24"
+          >
+            <circle cx="12" cy="12" r="8.5" />
+            <path d="M12 10.5v5" />
+            <path d="M12 7.5h.01" />
+          </svg>
+        </span>
+        <p className="font-semibold text-lg ">
+          We believe great marketing isn’t about doing more.{" "}
+          <span className="text-[#18C6C7]">
+            It’s about doing what matters.
+          </span>
+        </p>
       </div>
     </section>
   );

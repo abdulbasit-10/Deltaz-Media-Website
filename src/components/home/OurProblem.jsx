@@ -1,4 +1,4 @@
-import teamImage from "../../assets/Image for why choose us.png";
+import teamImage from "../../assets/image1.png";
 
 function OurProblem() {
   return (
@@ -7,7 +7,7 @@ function OurProblem() {
       aria-labelledby="problem-heading"
       className="
         w-full
-        bg-[#EFF7F8]
+        bg-[#E8F4F5B5]/71
         px-5 py-10
         font-['Plus_Jakarta_Sans']
         sm:px-8 sm:py-12
@@ -19,7 +19,7 @@ function OurProblem() {
           mx-auto grid w-full max-w-[1120px]
           grid-cols-1 items-center
           gap-8
-          rounded-[18px]
+          rounded-3xl
           border border-[#BEDCE0]
           bg-white
           p-6
@@ -69,7 +69,7 @@ function OurProblem() {
             <span
               className="
                 block
-                bg-[linear-gradient(100deg,#00786F_0%,#0066AF_100%)]
+                bg-[linear-gradient(90deg,#0EA4AF_0%,#032527_38.94%,#0EA4AF_73.56%)]
                 bg-clip-text
                 text-transparent
               "
@@ -97,20 +97,18 @@ function OurProblem() {
             "
           >
             <p>
-              You’re posting on social media, running campaigns, investing
-              in ads, and updating your website. Maybe even working with
-              multiple freelancers or agencies. But if none of those
-              efforts are working towards the same business goal, you’re
-              left with more activity, not necessarily more growth.
+             A good business can still struggle to grow when the right people can't find it, trust it, or understand why they should choose it.
             </p>
 
-            <p>
+            {/* <p>
               A good business can still struggle to grow when the right
               people can’t find it, trust it, or understand why they should
               choose it.
-            </p>
+            </p> */}
 
-            <p>That’s where we come in.</p>
+            <p className="font-semibold text-gray-600 text-[13px] sm:text-[12px] xl:text-[16px] mt-4">
+              That’s where we come in.
+            </p>
           </div>
         </div>
 

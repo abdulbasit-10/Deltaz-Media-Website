@@ -1,4 +1,4 @@
-import successImage from "../../assets/Success.png";
+import successImage from "../../assets/image2.png";
 import whiteArrow from "../../assets/meteor-icons_arrow-up-right (white).png";
 
 function SuccessStories1() {
@@ -62,10 +62,10 @@ function SuccessStories1() {
           >
             <span
               aria-hidden="true"
-              className="h-px w-[16px] bg-[#0AA5B3]"
+              className="h-px w-[16px]  bg-[#0AA5B3]"
             />
 
-            <span>Our Services</span>
+            <span className="text-sm">Our Services</span>
 
             <span
               aria-hidden="true"
@@ -81,7 +81,7 @@ function SuccessStories1() {
               text-[27px] font-extrabold
               uppercase leading-[1.35]
               tracking-[-0.035em]
-              lg:text-[32px]
+              lg:text-[38px]
             "
           >
             Results Are Easier To Talk About
@@ -90,7 +90,7 @@ function SuccessStories1() {
               className="
                 mt-[4px] block
                 font-['Plus_Jakarta_Sans']
-                text-[#55DECE]
+                text-[#0EA4AF]
               "
             >
               Than To Deliver
@@ -100,7 +100,7 @@ function SuccessStories1() {
           <p
             className="
               mt-[7px]
-              text-[14px] font-bold
+              text-[20px] font-bold
               leading-[1.4] tracking-[-0.03em]
             "
           >
@@ -110,8 +110,8 @@ function SuccessStories1() {
           <p
             className="
               mt-[22px]
-              text-[12px] leading-[1.6]
-              text-[#C2D5D7]
+              text-[14px] leading-[1.6]
+              text-[#D1D5DBE5]
             "
           >
             Every business starts from a different place. Different
@@ -127,11 +127,10 @@ function SuccessStories1() {
               group mt-[18px] inline-flex min-h-[40px]
               items-center justify-center gap-2
               self-start rounded-full
-              border border-[#0AA5B3]
-              bg-[#0AA5B3]
-              px-[16px] py-[10px]
+              bg-[#0E7C86]
+              px-[18px] py-4
               font-['Inter']
-              text-[11px] font-medium text-white
+              text-[16px] font-medium text-white
               shadow-[0_4px_10px_rgba(10,165,179,0.18)]
               transition-all duration-200
               hover:border-white
@@ -148,7 +147,7 @@ function SuccessStories1() {
               alt=""
               aria-hidden="true"
               className="
-                h-[14px] w-[14px]
+                h-[18px] w-[18px]
                 object-contain
                 transition-transform duration-200
                 group-hover:translate-x-[2px]

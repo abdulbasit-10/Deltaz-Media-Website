@@ -1,34 +1,8 @@
-const principles = [
-  {
-    number: "01",
-    title: "Help People Find You",
-    description:
-      "A beautiful website is pointless if nobody finds it through search or ads.",
-  },
-  {
-    number: "02",
-    title: "Understand What You Do",
-    description:
-      "Traffic means very little if visitors don’t instantly grasp your value proposition.",
-  },
-  {
-    number: "03",
-    title: "Create Real Value",
-    description:
-      "Content doesn’t create business value just because it gets published on a calendar.",
-  },
-  {
-    number: "04",
-    title: "Drive Meaningful Growth",
-    description:
-      "A monthly report isn’t proof of growth unless it ties directly to your revenue goals.",
-  },
-];
+import approachImage from "../../assets/Story image.png";
 
-const approachPoints = [
-  "Comprehensive business audit",
-  "Custom growth roadmap",
-  "Direct alignment with revenue milestones",
+const approachSteps = [
+  "Understand the business first",
+  "Build the right solutions around it",
 ];
 
 function AboutApproach() {
@@ -37,251 +11,104 @@ function AboutApproach() {
       id="about-approach"
       aria-labelledby="approach-heading"
       className="
-        w-full
-        bg-[#EAF5F6]
-        px-5 pb-12 pt-10
-        font-['Outfit']
-        text-[#103238]
-        sm:px-8 sm:pb-[44px] sm:pt-[36px]
+        relative isolate overflow-hidden bg-[#eff8f8]
+        px-6 py-14 font-['Outfit'] text-[#062d30]
+        sm:px-10 sm:py-16
+        lg:min-h-[587px] lg:px-[5.55vw] lg:py-[80px]
       "
     >
       <div
-        className="mx-auto w-full max-w-[1060px]"
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_100%_0%,rgba(201,246,247,0.65)_0%,transparent_38%),radial-gradient(ellipse_at_0%_100%,rgba(206,245,241,0.5)_0%,transparent_32%)]"
+      />
+
+      <div
+        className="
+          mx-auto grid w-full max-w-[1281px] items-center gap-10
+          lg:min-h-[427px] lg:grid-cols-[minmax(0,609px)_minmax(0,1fr)]
+          lg:gap-[39px]
+        "
       >
-        {/* Section introduction */}
-        <div
-          className="flex flex-col items-center text-center"
-        >
-          <span
-            className="
-              rounded-full
-              border border-[#B8E2E5]
-              bg-[#DEF2F3]
-              px-[12px] py-[5px]
-              text-[9px] font-semibold
-              uppercase tracking-[0.12em]
-              text-[#007D87]
-            "
-          >
-            Our Solution
-          </span>
+        <div className="flex flex-col gap-2 lg:min-h-[367px] lg:justify-center">
+          <p className="flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.04em] text-[#00676d]">
+            <span aria-hidden="true" className="h-px w-[22px] bg-[#348c90]" />
+            Who We Are
+            <span aria-hidden="true" className="h-px w-[22px] bg-[#348c90]" />
+          </p>
 
           <h2
             id="approach-heading"
             className="
-              mt-[16px] max-w-[800px]
-              font-['Manrope']
-              text-[28px] font-extrabold
-              leading-[1.2] tracking-[-0.035em]
-              sm:text-[32px]
-              lg:text-[34px]
+              max-w-[560px] font-['Manrope'] text-[30px] font-extrabold
+              leading-[1.08] tracking-[-0.045em]
+              sm:text-[36px] lg:text-[50px]
             "
           >
-            We Don’t Believe in Marketing for
-            <br
-              className="hidden sm:block"
-            />{" "}
-            <span
-              className="
-                bg-[linear-gradient(100deg,#007D87_0%,#0065B0_100%)]
-                bg-clip-text text-transparent
-              "
-            >
-              the Sake of Marketing.
-            </span>
+            Deltaz Media is More
+            <br className="hidden sm:block" /> Than an Agency.
           </h2>
 
-          <p
-            className="
-              mt-[16px] max-w-[700px]
-              text-[12px] leading-[1.6]
-              text-[#6C848A]
-              sm:text-[13px]
-            "
-          >
-            Every part of your digital presence should have a clear,
-            measurable purpose.
-          </p>
+          <div className="mt-2 max-w-[609px] space-y-3 text-[16px] leading-[1.55] text-[#506266]">
+            <p>
+              We’re a team driven by ideas, creativity, and a shared commitment
+              to helping businesses succeed.
+            </p>
+            <p>
+              From startups finding their place in the market to established
+              companies looking to expand, we work alongside our clients to
+              understand their challenges, identify opportunities, and turn
+              ambitious goals into actionable strategies.
+            </p>
+          </div>
         </div>
 
-        {/* Four purpose cards */}
         <div
+          aria-label="Our simple approach"
           className="
-            mt-8 grid grid-cols-1 gap-4
-            sm:mt-7 sm:grid-cols-2
-            lg:grid-cols-4
+            grid w-full grid-cols-1 gap-3
+            sm:grid-cols-[minmax(0,1fr)_minmax(180px,0.65fr)]
+            sm:items-stretch sm:gap-2
+            lg:h-[367px] lg:grid-cols-[minmax(0,366px)_minmax(0,238px)]
           "
         >
-          {principles.map((principle) => (
-            <article
-              key={principle.number}
-              className="
-                rounded-[12px]
-                border border-[#E2F0F1]
-                bg-white
-                p-5
-                shadow-[0_6px_12px_rgba(23,72,78,0.08)]
-              "
-            >
-              <span
-                className="
-                  inline-flex h-[32px] w-[32px]
-                  items-center justify-center
-                  rounded-[8px]
-                  bg-[#C9F1F0]
-                  text-[12px] font-bold
-                  text-[#08646D]
-                "
-              >
-                {principle.number}
-              </span>
-
-              <h3
-                className="
-                  mt-[15px]
-                  text-[13px] font-bold
-                  leading-[1.4]
-                  text-[#12343A]
-                "
-              >
-                {principle.title}
-              </h3>
-
-              <p
-                className="
-                  mt-[9px]
-                  text-[11px] leading-[1.6]
-                  text-[#74868E]
-                "
-              >
-                {principle.description}
+          <div className="relative min-h-[260px] overflow-visible sm:min-h-[300px] lg:min-h-0">
+            <img
+              src={approachImage}
+              alt="A team working together to plan a business strategy"
+              className="h-full min-h-[260px] w-full rounded-[20px] object-cover object-center sm:min-h-[300px] lg:min-h-0"
+            />
+            <div className="
+              absolute left-4 top-4 z-10 rounded-[12px] bg-white
+              px-4 py-[10px] text-[#062d30]
+              shadow-[0_8px_20px_rgba(0,35,38,0.18)]
+              sm:-left-[72px] sm:top-[14px]
+            ">
+              <p className="text-[26px] font-semibold leading-5 text-[#188c94]">
+                Our approach
               </p>
-            </article>
-          ))}
-        </div>
-
-        {/* Holistic approach */}
-        <div
-          className="
-            mx-auto mt-8 grid w-full max-w-[940px]
-            grid-cols-1 items-center gap-6
-            rounded-[18px]
-            border border-[#C7E9EC]
-            bg-white
-            p-6
-            shadow-[0_8px_15px_rgba(23,72,78,0.12)]
-            sm:mt-[32px] sm:p-6
-            md:grid-cols-[1fr_1fr]
-            lg:gap-7 lg:p-7
-          "
-        >
-          <div>
-            <p
-              className="
-                text-[10px] font-semibold
-                uppercase tracking-[0.16em]
-                text-[#0097A3]
-              "
-            >
-              Holistic Approach
-            </p>
-
-            <h3
-              className="
-                mt-[10px]
-                font-['Outfit']
-                text-[23px] font-extrabold
-                leading-[1.2] tracking-[-0.03em]
-                text-[#12343A]
-                lg:text-[24px]
-              "
-            >
-              One Business. One Goal. The Right Strategy Behind It.
-            </h3>
-
-            <p
-              className="
-                mt-[12px]
-                text-[11px] leading-[1.6]
-                text-[#74868E]
-              "
-            >
-              We don’t start by selling you a list of disconnected
-              services. We start by understanding your business. Where
-              are you now? Where do you want to go? What’s getting in
-              the way?
-            </p>
-
-            <ul
-              className="mt-[15px] space-y-[7px]"
-            >
-              {approachPoints.map((point) => (
-                <li
-                  key={point}
-                  className="
-                    flex items-start gap-[7px]
-                    text-[10px] font-medium
-                    leading-[1.5] text-[#526B74]
-                  "
-                >
-                  <span
-                    aria-hidden="true"
-                    className="text-[#0AA5B3]"
-                  >
-                    ✓
-                  </span>
-
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
+              <p className="text-[21px] font-bold leading-5 mt-2">is simple:</p>
+            </div>
           </div>
 
-          {/* Strategy statement */}
-          <div
-            className="
-              rounded-[12px]
-              bg-[linear-gradient(120deg,#032D31_0%,#075052_100%)]
-              px-6 py-7
-              text-white
-              shadow-[0_6px_12px_rgba(0,60,66,0.15)]
-              lg:px-7 lg:py-6
-            "
-          >
-            <p
-              className="
-                text-[9px] font-medium
-                uppercase tracking-[0.16em]
-                text-[#27C8C4]
-              "
-            >
-              Strategic Framework
-            </p>
-
-            <blockquote
-              className="
-                mt-[16px]
-                text-[17px] font-bold
-                leading-[1.45] tracking-[-0.02em]
-              "
-            >
-              “Strategy Without Execution Stays in a Presentation.
-              Execution Without Strategy
-              <br
-                className="hidden lg:block"
-              />{" "}
-              Creates Noise.”
-            </blockquote>
-
-            <p
-              className="
-                mt-[14px]
-                text-[10px] leading-[1.5]
-                text-[#91BABC]
-              "
-            >
-              You need both working together seamlessly.
-            </p>
+          <div className="grid grid-cols-1 gap-3 sm:grid-rows-2 lg:gap-[10px]">
+            {approachSteps.map((step, index) => (
+              <article
+                key={step}
+                className="
+                  flex min-h-[144px] flex-col justify-center rounded-[22px]
+                  bg-[#032f32] px-5 py-5 text-white
+                  sm:min-h-0 sm:px-6
+                  lg:rounded-[22px] lg:px-6
+                "
+              >
+                <span className="mb-2 flex h-[21px] w-[21px] items-center justify-center rounded-full bg-[#00C9A7] text-[14px] font-bold leading-none text-[#00383b]">
+                  {index + 1}
+                </span>
+                <h3 className="max-w-[190px] text-[19px]  leading-[1.05] tracking-[-0.025em] sm:text-[30px]">
+                  {step}
+                </h3>
+              </article>
+            ))}
           </div>
         </div>
       </div>

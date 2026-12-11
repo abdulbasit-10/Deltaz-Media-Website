@@ -1,140 +1,146 @@
-import shahnoorLogo from "../../assets/Shahnoor.png";
-import jarvisLogo from "../../assets/jarvis.png";
-import makaanLogo from "../../assets/makaan.png";
-import saConsultantsLogo from "../../assets/SA Consultants.png";
-import adlyticXLogo from "../../assets/Adlytic X.png";
-import drGloriaLogo from "../../assets/dr.gloria.png";
+import devflowLogo from "../../assets/partner-devflow.png";
+import hubspotLogo from "../../assets/partner-hubspot.png";
+import metaLogo from "../../assets/partner-meta.png";
+import partnerDots from "../../assets/partner-dots.svg";
+import godaddyLogo from "../../assets/partner-godaddy.svg";
+import shahnoorLogo from "../../assets/partner-shahnoor.svg";
+import encovaLogo from "../../assets/partner-encova.svg";
 
-
-const logos = [
-  { name: "Shahnoor", image: shahnoorLogo },
-  { name: "Jarvis", image: jarvisLogo },
-  { name: "Makaan", image: makaanLogo },
-  { name: "SA Consultants", image: saConsultantsLogo },
-  { name: "Adlytic X", image: adlyticXLogo },
-  { name: "Dr. Gloria", image: drGloriaLogo },
+const partners = [
+  { name: "Devflow", image: devflowLogo, type: "devflow" },
+  { name: "GoDaddy", image: godaddyLogo, type: "godaddy" },
+  { name: "Shahnoor", image: shahnoorLogo, type: "shahnoor" },
+  { name: "Encova Solution", image: encovaLogo, type: "encova" },
+  { name: "HubSpot", image: hubspotLogo, type: "hubspot" },
+  { name: "Meta", image: metaLogo, type: "meta" },
+  { name: "HubSpot", image: hubspotLogo, type: "hubspot" },
 ];
 
-const BOX_WIDTH = 153;
-const GAP = 7;
-
 function TrustedBrands() {
-  // Fixed section appearance; no theme switching.
-  const isLight = true;
-
-  const logoCardClass = isLight
-    ? "rounded-[6px] border border-[#D9E8E9] bg-white shadow-[0_2px_7px_rgba(19,83,88,0.07)]"
-    : "rounded-[6px] border border-[#8FCFD3] bg-[#D7F0F1] shadow-[0_1px_3px_rgba(0,0,0,0.18)]";
-
   return (
     <section
-  id="partners"
-  className={`relative h-[470px] w-full overflow-hidden transition-colors duration-300 ${
-    isLight ? "bg-[#F7FBFB]" : "bg-[#071F22]"
-  }`}
->
-  {isLight && (
-    <>
-      <div className="pointer-events-none absolute -left-[190px] -top-[170px] h-[390px] w-[470px] rounded-full bg-[#8ED7D8]/45 blur-[110px]" />
+      id="partners"
+      aria-labelledby="partners-heading"
+      className="relative isolate flex min-h-[580px] w-full flex-col items-center justify-center gap-[50px] overflow-hidden border-b border-partners-border bg-white py-16 sm:py-20"
+    >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-[350px] -top-[281px] z-0 size-[600px] rounded-full bg-[radial-gradient(circle,rgba(41,205,211,0.18)_0%,transparent_68%)]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-[min(79vw,1138px)] top-[272px] z-0 size-[600px] rounded-full bg-[radial-gradient(circle,rgba(41,205,211,0.18)_0%,transparent_68%)]"
+      />
 
-      <div className="pointer-events-none absolute -bottom-[210px] -left-[150px] h-[390px] w-[490px] rounded-full bg-[#61BEC1]/35 blur-[115px]" />
-
-      <div className="pointer-events-none absolute -bottom-[210px] -right-[165px] h-[410px] w-[510px] rounded-full bg-[#77CDCF]/35 blur-[125px]" />
-    </>
-  )}
-      <div className="relative z-10 mx-auto flex w-full max-w-[700px] flex-col items-center px-[24px] pt-[61px] text-center">
-        <div
-          className={`font-['Inter'] text-[12px] font-medium leading-none ${
-            isLight ? "text-[#00737C]" : "text-[#C5D1D2]"
-          }`}
-        >
-          Our Partners
+      <div className="relative z-10 flex w-full max-w-[769px] flex-col items-center gap-6 px-5 text-center sm:px-8">
+        <div className="flex items-center gap-2 font-['Inter'] text-[17px] font-medium capitalize leading-normal text-partners-primary">
+          <img
+            src={partnerDots}
+            alt=""
+            aria-hidden="true"
+            className="block h-[23.203px] w-[44.5px] shrink-0"
+          />
+          <span>Our Partners</span>
         </div>
 
         <h2
-          className={`mt-[20px] font-['Manrope'] text-[35px] font-extrabold leading-[1.08] tracking-[-1.2px] ${
-            isLight ? "text-[#25282B]" : "text-[#F3F7F7]"
-          }`}
+          id="partners-heading"
+          className="flex flex-col items-center font-['Plus_Jakarta_Sans'] text-[clamp(2rem,3.34vw,3rem)] font-extrabold leading-[1.25] tracking-[-2px] text-partners-heading"
         >
-          Trusted by Leading That
-          <br />
-          Drive Digital{" "}
-          <span
-            className={
-              isLight
-                ? "font-['Plus_Jakarta_Sans'] bg-[linear-gradient(100deg,#0A5961_0%,#075F86_44%,#0078B6_72%,#00A6D8_100%)] bg-clip-text text-transparent drop-shadow-[0_1px_5px_rgba(0,133,190,0.18)]"
-                : "font-['Plus_Jakarta_Sans'] text-[#18D0E4]"
-            }
-          >
-            Brands
+          <span>Trusted by Leading That</span>
+          <span className="flex flex-wrap justify-center gap-1">
+            <span className="font-bold">Drive Digital</span>
+            <span className="bg-gradient-to-b from-partners-gradient-start to-partners-gradient-end bg-clip-text text-transparent">
+              Brands
+            </span>
           </span>
         </h2>
 
-        <p
-          className={`mt-[19px] max-w-[590px] font-['Inter'] text-[12px] font-normal leading-[1.35] ${
-            isLight ? "text-[#3F5557]" : "text-[#8EA5A6]"
-          }`}
-        >
+        <p className="flex min-h-[44px] items-center justify-center font-['Plus_Jakarta_Sans'] text-base font-normal leading-normal text-partners-copy">
           Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
           eiusmod tempor incididunt ut labore et dolore magna aliqua.
         </p>
       </div>
 
-      <div className="absolute left-0 right-0 top-[252px] z-10 overflow-hidden">
-        <div className="animate-brands flex w-max items-center gap-[7px]">
-          {logos.map((logo, index) => (
-            <div
-              key={`first-${logo.name}-${index}`}
-              className={`flex h-[60px] w-[153px] shrink-0 items-center justify-center ${logoCardClass}`}
-            >
-              <img
-                src={logo.image}
-                alt={logo.name}
-                className="max-h-[44px] max-w-[125px] object-contain"
-              />
-            </div>
-          ))}
-
-          {logos.map((logo, index) => (
-            <div
-              key={`second-${logo.name}-${index}`}
-              className={`flex h-[60px] w-[153px] shrink-0 items-center justify-center ${logoCardClass}`}
-            >
-              <img
-                src={logo.image}
-                alt={logo.name}
-                className="max-h-[44px] max-w-[125px] object-contain"
-              />
-            </div>
-          ))}
+      <div className="relative z-10 w-full overflow-hidden">
+        <div className="partners-marquee flex w-max items-center">
+          <PartnerGroup />
+          <PartnerGroup ariaHidden />
         </div>
       </div>
-
-      <style>{`
-        @keyframes brandsMove {
-          from {
-            transform: translateX(0);
-          }
-
-          to {
-            transform: translateX(
-              calc(-1 * (${logos.length} * ${BOX_WIDTH}px + ${
-                logos.length - 1
-              } * ${GAP}px))
-            );
-          }
-        }
-
-        .animate-brands {
-          animation: brandsMove 28s linear infinite;
-          will-change: transform;
-        }
-
-        .animate-brands:hover {
-          animation-play-state: paused;
-        }
-      `}</style>
     </section>
+  );
+}
+
+function PartnerGroup({ ariaHidden = false }) {
+  return (
+    <ul
+      aria-hidden={ariaHidden || undefined}
+      className="flex w-max shrink-0 list-none items-center gap-[10px] pl-[max(0px,calc((100vw-1440px)/2+214px))] pr-[10px]"
+    >
+      {partners.map((partner, index) => (
+        <li
+          key={`${partner.name}-${index}`}
+          className="flex h-[94px] shrink-0 items-center justify-center rounded-[10px] border border-partners-card-border bg-white px-8 py-4"
+        >
+          <PartnerLogo partner={partner} />
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function PartnerLogo({ partner }) {
+  if (partner.type === "devflow") {
+    return (
+      <div className="relative h-[61.895px] w-[124.727px] shrink-0 overflow-hidden">
+        <img
+          src={partner.image}
+          alt=""
+          aria-hidden="true"
+          className="absolute left-[0.47%] top-[-219.9%] block h-[361.62%] w-[99.39%] max-w-none"
+        />
+      </div>
+    );
+  }
+
+  if (partner.type === "hubspot") {
+    return (
+      <div className="relative h-[61px] w-[160.818px] shrink-0 overflow-hidden">
+        <img
+          src={partner.image}
+          alt=""
+          aria-hidden="true"
+          className="absolute left-[-9.36%] top-[-29.87%] block h-[171.43%] w-[115.76%] max-w-none"
+        />
+      </div>
+    );
+  }
+
+  if (partner.type === "meta") {
+    return (
+      <img
+        src={partner.image}
+        alt=""
+        aria-hidden="true"
+        className="block h-[61px] w-[127.349px] shrink-0 object-cover"
+      />
+    );
+  }
+
+  return (
+    <div
+      className={`flex h-[45px] shrink-0 items-center justify-center overflow-hidden ${
+        partner.type === "encova" ? "w-[119.011px]" : "w-[179.195px]"
+      }`}
+    >
+      <img
+        src={partner.image}
+        alt=""
+        aria-hidden="true"
+        className="block max-h-full max-w-full shrink-0"
+      />
+    </div>
   );
 }
 

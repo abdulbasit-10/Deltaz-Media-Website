@@ -34,9 +34,9 @@ function Header() {
     <header
       className="
         fixed inset-x-0 top-0 z-50
-        h-[69px]
-        border-b border-[#245055]/60
-        bg-[#032D31]
+        h-[100px]
+        border-b border-[#24545A]
+        bg-[#032C31]
       "
     >
       <div
@@ -56,7 +56,7 @@ function Header() {
           <img
             src={logo}
             alt="Deltaz Media"
-            className="h-auto w-[104px]"
+            className="h-[102px] w-[128px]"
           />
         </a>
 
@@ -69,7 +69,7 @@ function Header() {
             border border-[#32818A]/60
             bg-[#083439]
             p-[7px]
-            shadow-[inset_0_0_10px_rgba(42,164,177,0.25)]
+            shadow-[inset_0_0_10px_rgba(42,164,177,0.50)]
             lg:flex
           "
         >

@@ -4,6 +4,7 @@ import OurSolution from "../components/home/OurSolution";
 import Services from "../components/home/Services";
 import HowWeWork from "../components/home/HowWeWork";
 import SuccessStories1 from "../components/home/SuccessStories1";
+import TargetAudiences from "../components/home/TargetAudiences";
 import SuccessStories2 from "../components/home/SuccessStories2";
 import TrustedBrands from "../components/home/TrustedBrands";
 import LatestInsights from "../components/home/LatestInsights";
@@ -17,9 +18,10 @@ function Home() {
       <OurSolution />
       <Services />
       <HowWeWork />
-      <SuccessStories1 />
-      <SuccessStories2 />
       <TrustedBrands />
+      <SuccessStories1 />
+      <TargetAudiences />
+      {/* <SuccessStories2 /> */}
       <LatestInsights />
       <LastCard />
     </>

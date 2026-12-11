@@ -1,4 +1,4 @@
-import startupIcon from "../../assets/startup.png";
+import startupIcon from "../../assets/Startup.png";
 import smeIcon from "../../assets/Growth.png";
 import foundersIcon from "../../assets/ceos.png";
 import internationalIcon from "../../assets/International.png";

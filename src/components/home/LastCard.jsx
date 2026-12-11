@@ -1,117 +1,57 @@
-import lastCardWaves from "../../assets/Waves for last card.png";
-import greenArrowIcon from "../../assets/meteor-icons arrow-up-right (green).png";
 import blackArrowIcon from "../../assets/meteor-icons arrow-up-right (black).png";
-import whiteArrowIcon from "../../assets/meteor-icons_arrow-up-right (white).png";
 
-
-const LastCard = () => {
-  // Fixed section appearance; no theme switching.
-  const isLight = true;
-
+function LastCard() {
   return (
     <section
-      className={`w-full px-[5%] py-[65px] transition-colors duration-300 ${
-        isLight ? "bg-[#FFFFFF]" : "bg-[#082D31]"
-      }`}
+      id="contact"
+      className="flex min-h-[616px] w-full items-center justify-center border-b border-[#20d4e3] bg-white px-6 py-12 sm:px-8 sm:py-16 lg:px-[clamp(48px,8.125vw,117px)] lg:py-[100px]"
     >
-      <div
-        className={`relative mx-auto flex min-h-[268px] w-full max-w-[741px] items-center justify-center overflow-hidden rounded-[20px] ${
-          isLight
-            ? "bg-[#0BBBC4] shadow-[0_12px_28px_rgba(0,111,118,0.16)]"
-            : "bg-[#0B747D]"
-        }`}
-      >
-        {isLight && (
-          <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_bottom,transparent_8%,rgba(0,126,135,0.08)_36%,rgba(0,91,99,0.28)_62%,rgba(0,82,89,0.88)_100%)]" />
-        )}
-
-        <img
-          src={lastCardWaves}
-          alt=""
+      <div className="relative flex min-h-[416px] w-full max-w-[1188px] items-center justify-center overflow-hidden rounded-[24px] bg-[linear-gradient(180deg,#08c2c9_0%,#00a4aa_43%,#006d70_100%)] px-6 py-12 shadow-[0_12px_28px_rgba(0,111,118,0.16)] sm:px-10 lg:px-14">
+        <div
           aria-hidden="true"
-          className={`pointer-events-none absolute inset-0 h-full w-full object-cover object-center ${
-            isLight ? "opacity-35" : "opacity-90"
-          }`}
+          className="pointer-events-none absolute -left-[130px] top-[-120px] h-[360px] w-[270px] rounded-full bg-[#b9f0f1]/35 blur-[75px]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-[185px] left-1/2 h-[300px] w-[680px] -translate-x-1/2 rounded-full bg-[#005f66]/40 blur-[90px]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-[110px] -right-[100px] h-[270px] w-[330px] rounded-full bg-[#86eef0]/20 blur-[80px]"
         />
 
-        {isLight && (
-          <>
-            <div className="pointer-events-none absolute -left-[140px] -top-[115px] h-[300px] w-[370px] rounded-full bg-[#86EEF0]/28 blur-[80px]" />
-            <div className="pointer-events-none absolute -bottom-[160px] right-[-95px] h-[315px] w-[390px] rounded-full bg-[#005F66]/24 blur-[95px]" />
-          </>
-        )}
-
-        <div className="relative z-10 flex w-full flex-col items-center px-6 text-center">
-          {isLight && (
-            <div className="pointer-events-none absolute left-1/2 top-[12px] h-[125px] w-[560px] -translate-x-1/2 rounded-full bg-[#006F76]/45 blur-[30px]" />
-          )}
-
-          <h2 className="relative z-10 max-w-[600px] font-['Plus_Jakarta_Sans'] text-[25px] font-bold leading-[1.18] tracking-[-0.7px] text-white sm:text-[34px] md:text-[31px]">
-            Your Next{" "}
-            <span
-              className={
-                isLight
-                  ? "text-[#38E5E8] drop-shadow-[0_1px_2px_rgba(0,91,99,0.28)]"
-                  : "text-[#20C5D4]"
-              }
-            >
-              Growth
-            </span>{" "}
-            Opportunity Could
-            <br />
-            Be Closer Than You Think.
-          </h2>
-
-          <p className="relative z-10 mt-[9px] max-w-[560px] font-['Inter'] text-[9px] font-normal leading-[1.35] text-white/85 sm:text-[11px] md:text-[9.5px]">
-            Your business has something valuable to offer. But if the right
-            people can&apos;t find you, remember you, or understand why
-            <br className="hidden sm:block" />
-            they should choose you, that potential stays hidden.
-          </p>
-
-          <div className="mt-[15px] flex items-center justify-center gap-[9px]">
-            <a
-              href="#contact"
-              className={`group flex h-[35px] items-center justify-center gap-[7px] rounded-full border px-[14px] font-['Inter'] text-[12px] font-bold transition-all duration-300 ease-out ${
-                isLight
-                  ? "border-[#BDF4F5]/70 bg-[linear-gradient(100deg,#B9F0F1_0%,#8EDDE1_52%,#69C8D0_100%)] !text-[#07383B] shadow-[0_4px_12px_rgba(0,76,82,0.18)] hover:border-white hover:bg-none hover:bg-transparent hover:!text-white"
-                  : "border-white bg-white !text-[#0B8995] hover:bg-transparent hover:!text-white"
-              }`}
-            >
-              <span>Book Your Free Audit</span>
-
-              <span className="relative h-[14px] w-[14px]">
-                <img
-                  src={isLight ? blackArrowIcon : greenArrowIcon}
-                  alt=""
-                  aria-hidden="true"
-                  className="absolute inset-0 h-[14px] w-[14px] object-contain transition-opacity duration-300 group-hover:opacity-0"
-                />
-
-                <img
-                  src={whiteArrowIcon}
-                  alt=""
-                  aria-hidden="true"
-                  className="absolute inset-0 h-[14px] w-[14px] object-contain opacity-0 transition-opacity duration-300 group-hover:opacity-100"
-                />
-              </span>
-            </a>
-
-            <a
-              href="#work"
-              className={`flex h-[35px] items-center justify-center rounded-full border px-[16px] font-['Inter'] text-[12px] font-bold transition-all duration-300 ease-out ${
-                isLight
-                  ? "border-white bg-transparent !text-white hover:bg-white hover:!text-[#00757C]"
-                  : "border-white bg-transparent text-white hover:bg-white hover:!text-[#0B8995]"
-              }`}
-            >
-              See What We&apos;ve Achieved
-            </a>
+        <div className="relative z-10 flex w-full max-w-[898px] flex-col items-center gap-6 text-center">
+          <div className="flex flex-col items-center gap-3">
+            <h2 className="max-w-[700px] font-['Plus_Jakarta_Sans'] text-[clamp(1.5rem,2.22vw,2rem)] font-bold leading-[1.16] tracking-[-0.5px] text-white">
+              Your Next Growth Opportunity Could Be Closer Than You Think.
+            </h2>
+            <p className="font-['Inter'] text-sm font-medium leading-[1.5] text-white sm:text-base">
+              You may already have the right product.
+            </p>
+            <p className="max-w-[720px] font-['Inter'] text-xs font-normal leading-[1.55] text-white/85 sm:text-sm">
+              The question is whether your marketing is helping the right
+              people find you, trust you, and choose you. Let&apos;s look at
+              what&apos;s working, what&apos;s being missed, and where your
+              biggest opportunities might be hiding.
+            </p>
           </div>
+
+          <a
+            href="#contact"
+            className="group inline-flex min-h-[56px] items-center justify-center gap-[10px] rounded-full border border-white/60 bg-[#b9f0f1]/55 px-5 font-['Inter'] text-sm font-semibold text-[#07383b] shadow-[0_4px_12px_rgba(0,76,82,0.18)] transition-colors hover:border-white hover:bg-transparent hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none sm:px-[22px]"
+          >
+            <span>Book Your Growth Strategy Call</span>
+            <img
+              src={blackArrowIcon}
+              alt=""
+              aria-hidden="true"
+              className="block h-4 w-4 shrink-0 object-contain transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
+            />
+          </a>
         </div>
       </div>
     </section>
   );
-};
+}
 
 export default LastCard;

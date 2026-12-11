@@ -5,7 +5,70 @@
 @import url("https://fonts.googleapis.com/css2?family=Matemasie&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;600;700&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Cousine:wght@400&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lemon&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@500&display=swap");
 @import "tailwindcss";
+
+@theme {
+  --color-insights-background-start: #1e464b;
+  --color-insights-background-end: #214e53;
+  --color-insights-accent: #00e5cc;
+  --color-insights-button: #0e7c86;
+  --color-audiences-background: #e8f4f5b5;
+  --color-audiences-heading: #032527;
+  --color-audiences-card: #f5fafa;
+  --color-audiences-card-border: #cedde0;
+  --color-audiences-copy: #000000b3;
+  --color-audiences-featured: #032c31;
+  --color-audiences-featured-copy: #d1d5dbe6;
+  --color-partners-primary: #00666c;
+  --color-partners-heading: #032527;
+  --color-partners-copy: #011719;
+  --color-partners-border: #20d4e3;
+  --color-partners-card-border: #00666c33;
+  --color-partners-gradient-start: #00c9a7;
+  --color-partners-gradient-end: #032c31;
+  --color-solution-background: #032c31;
+  --color-solution-card: #04363c;
+  --color-solution-muted: #d1d5db;
+  --color-solution-accent: #0ea4af;
+  --color-solution-label: #58e1cf;
+  --color-solution-quote: #08e6cf;
+  --color-services-section: #eff7f8;
+  --color-services-heading: #032527;
+  --color-services-card-start: #032c31;
+  --color-services-card-end: #05484a;
+  --color-services-accent: #08e6cf;
+  --color-services-copy: #d1d5db;
+  --color-services-link: #008eff;
+  --color-services-button: #0e7c86;
+  --color-process-background: #eff7f8;
+  --color-process-heading: #032527;
+  --color-process-copy: #5a757c;
+  --color-process-glow: #00c9a712;
+  --font-solution-heading: "Plus Jakarta Sans", sans-serif;
+  --font-solution-quote: "Lemon", serif;
+}
+
+@keyframes partners-marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.partners-marquee {
+  animation: partners-marquee 32s linear infinite;
+}
+
+.partners-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partners-marquee {
+    animation: none;
+  }
+}
 
 :root {
   font-synthesis: none;

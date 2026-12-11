@@ -1,294 +1,99 @@
-import growthDevelopmentIcon from "../../assets/Growth Development.png";
-import transparentProcessIcon from "../../assets/Transparent Process.png";
-import clientCentricIcon from "../../assets/Client Centric Focus.png";
-import storyImage from "../../assets/Story image.png";
-import storyWaves from "../../assets/Waves for success stories.png";
-import goalIcon from "../../assets/Goal Oriented Approach.png";
-
-const steps = [
+const storyCards = [
   {
-    title: "Goal Oriented Approach",
+    label: "Our Mission",
+    heading: "Making Digital Growth Simpler and More Meaningful.",
     description:
-      "We align technology with your business objectives.",
-    icon: "goal",
+      "To empower businesses with creative, strategic, and results-focused digital solutions that strengthen their presence, build trust, and create measurable business opportunities.",
+    icon: "mission",
   },
   {
-    title: "Growth-Development",
+    label: "Our Vision",
+    heading: "To Be the Growth Partner Businesses Trust.",
     description:
-      "Faster delivery through iterative and adaptive processes.",
-    icon: "shield",
-  },
-  {
-    title: "Transparent Process",
-    description:
-      "Clear communication and regular updates every step of the way.",
-    icon: "link",
-  },
-  {
-    title: "Client-Centric Focus",
-    description:
-      "Your success is our priority, always. So, keep growing with us.",
-    icon: "database",
+      "To become a trusted digital growth partner for ambitious businesses in the UAE and beyond, recognized for creativity, innovation, transparency, and meaningful results.",
+    icon: "vision",
   },
 ];
+
+function StoryIcon({ type }) {
+  return (
+    <svg
+      aria-hidden="true"
+      className="h-[19px] w-[19px]"
+      fill="none"
+      stroke="currentColor"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      strokeWidth="1.7"
+      viewBox="0 0 24 24"
+    >
+      {type === "mission" ? (
+        <>
+          <path d="M12 3.5a8.5 8.5 0 1 0 8.5 8.5" />
+          <path d="M12 7a5 5 0 1 0 5 5" />
+          <path d="m12 12 7-7" />
+          <path d="M15.5 5H19v3.5" />
+        </>
+      ) : (
+        <>
+          <path d="M2.5 12s3.3-6 9.5-6 9.5 6 9.5 6-3.3 6-9.5 6-9.5-6-9.5-6Z" />
+          <circle cx="12" cy="12" r="2.7" />
+          <path d="M12 2.5v1.2M4.6 4.6l.9.9m13-0.9-.9.9" />
+        </>
+      )}
+    </svg>
+  );
+}
 
 function AboutStory() {
   return (
     <section
       id="about-story"
-      aria-labelledby="story-heading"
+      aria-label="Our mission and vision"
       className="
-        relative isolate overflow-hidden
-        bg-[#032D31]
-        px-5 py-12
-        font-['Outfit']
-        text-white
-        sm:px-8
-        lg:px-12 lg:py-[40px]
+        bg-[#032D31] px-5 py-12
+        font-['Outfit'] text-[#062d30]
+        sm:px-8 sm:py-14
+        lg:min-h-[502px] lg:px-10 lg:py-[80px]
       "
     >
-      {/* Background waves */}
-      <span
-        aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          inset-x-0 top-[60px] -z-10
-          h-[340px]
-          bg-[#73C4C7]/25
-        "
-        style={{
-          WebkitMaskImage: `url("${storyWaves}")`,
-          WebkitMaskRepeat: "no-repeat",
-          WebkitMaskPosition: "center",
-          WebkitMaskSize: "cover",
-          maskImage: `url("${storyWaves}")`,
-          maskRepeat: "no-repeat",
-          maskPosition: "center",
-          maskSize: "cover",
-        }}
-      />
-
       <div
-        className="mx-auto w-full max-w-[1060px]"
+        className="
+          mx-auto grid w-full max-w-[1104px] grid-cols-1 gap-6
+          sm:grid-cols-2 sm:gap-6
+          lg:min-h-[342px] lg:grid-cols-2 lg:gap-[60px]
+        "
       >
-        {/* Introduction and image */}
-        <div
-          className="
-            grid grid-cols-1 items-center
-            gap-8
-            md:grid-cols-[1.35fr_1fr]
-            md:gap-8
-          "
-        >
-          <div>
-            <h2
-              id="story-heading"
-              className="
-                max-w-[600px]
-                font-['Manrope']
-                text-[29px] font-extrabold
-                leading-[1.2] tracking-[-0.04em]
-                sm:text-[30px]
-                lg:text-[34px]
-              "
-            >
-              One Business. One Goal.
-              <br />
-              The Right Strategy Behind It.
-            </h2>
+        {storyCards.map((card) => (
+          <article
+            key={card.label}
+            className="
+              flex min-h-[300px] flex-col  items-start
+              rounded-[14px] bg-white p-6
+              sm:p-7
+              lg:min-h-[342px] lg:p-[30px]
+            "
+          >
+            <span className="flex h-[40px] w-[40px] items-center justify-center rounded-[11px] bg-[#00383C] text-white">
+              <StoryIcon type={card.icon} />
+            </span>
 
-            <p
-              className="
-                mt-[22px] max-w-[450px]
-                text-[13px] leading-[1.5]
-                text-[#D2E1E2]
-                sm:text-[12px]
-              "
-            >
-              We don’t start by selling you a list of services.
-              <br />
-              We start by understanding the business.
+            <p className="mt-[14px] text-[16px] font-medium leading-[1.4] text-[#007D87]">
+              {card.label}
             </p>
 
-            <ul
-              className="
-                mt-[18px] list-disc
-                space-y-[3px] pl-5
-                text-[13px] leading-[1.5]
-                text-[#D2E1E2]
-                sm:text-[12px]
-              "
-            >
-              <li>Where are you now?</li>
-              <li>Where do you want to go?</li>
-              <li>What’s getting in the way?</li>
-            </ul>
-          </div>
+            <h2 className="mt-4 max-w-[440px] font-['Manrope'] text-[19px] font-bold leading-[1.2] tracking-[-0.025em] text-[#062D31] sm:text-[28px]">
+              {card.heading}
+            </h2>
 
-          {/* Story image */}
-          <div
-            className="
-              relative mx-auto w-full
-              max-w-[260px]
-              pl-8
-              md:mr-0
-              lg:max-w-[280px]
-            "
-          >
-            <img
-              src={storyImage}
-              alt="A business strategy being mapped out on a planning board"
-              loading="lazy"
-              className="
-                block aspect-[0.88] w-full
-                rounded-[18px]
-                object-cover object-center
-              "
-            />
-
-            {/* Vertical GOAL label */}
-            <div
-              aria-hidden="true"
-              className="
-                absolute left-0 top-1/2
-                flex h-[170px] w-[88px] -translate-y-1/2
-                flex-col items-center justify-center
-                rounded-[16px]
-                border border-[#7ABFC3]/25
-                bg-[#032D31]/25
-                px-[20px] py-[10px]
-                font-['Matemasie']
-                text-[36px] font-normal
-                leading-none
-                backdrop-blur-[3px]
-                sm:h-[190px] sm:w-[96px] sm:text-[40px]
-              "
-            >
-              <span>G</span>
-              <span>O</span>
-              <span>A</span>
-              <span>L</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Process steps */}
-        <div
-          className="relative mt-10 lg:mt-8"
-        >
-          <div
-            aria-hidden="true"
-            className="
-              pointer-events-none absolute
-              left-[12.5%] right-[12.5%] top-[25px]
-              hidden h-px
-              bg-[#256067]/65
-              lg:block
-            "
-          />
-
-          <ol
-            className="
-              grid grid-cols-1 gap-8
-              min-[400px]:grid-cols-2
-              lg:grid-cols-4 lg:gap-7
-            "
-          >
-            {steps.map((step, index) => (
-              <li
-                key={step.title}
-                className="relative flex flex-col items-center text-center"
-              >
-                <div
-                  className="
-                    relative flex h-[50px] w-[50px]
-                    items-center justify-center
-                    rounded-full
-                    border border-[#008D98]
-                    bg-[#032D31]
-                  "
-                >
-                  {index > 0 && (
-                    <span
-                      aria-hidden="true"
-                      className="
-                        absolute -left-[5px] top-1/2
-                        hidden h-[5px] w-[5px]
-                        -translate-y-1/2 rounded-full
-                        bg-[#0AA5B3]
-                        shadow-[0_0_6px_rgba(10,165,179,0.7)]
-                        lg:block
-                      "
-                    />
-                  )}
-
-                  <ProcessIcon
-                    type={step.icon}
-                  />
-
-                  {index < steps.length - 1 && (
-                    <span
-                      aria-hidden="true"
-                      className="
-                        absolute -right-[5px] top-1/2
-                        hidden h-[5px] w-[5px]
-                        -translate-y-1/2 rounded-full
-                        bg-[#0AA5B3]
-                        shadow-[0_0_6px_rgba(10,165,179,0.7)]
-                        lg:block
-                      "
-                    />
-                  )}
-                </div>
-
-                <h3
-                  className="
-                    mt-[13px] max-w-[150px]
-                    text-[13px] font-bold
-                    leading-[1.5]
-                    text-[#0AB4C3]
-                  "
-                >
-                  {step.title}
-                </h3>
-
-                <p
-                  className="
-                    mt-[9px] max-w-[210px]
-                    text-[10px] leading-[1.5]
-                    text-[#D2E1E2]
-                  "
-                >
-                  {step.description}
-                </p>
-              </li>
-            ))}
-          </ol>
-        </div>
+            <p className="mt-[10px] max-w-[465px] text-[14px] leading-[1.55] text-[#687174]">
+              {card.description}
+            </p>
+          </article>
+        ))}
       </div>
     </section>
   );
 }
 
-function ProcessIcon({ type }) {
-  const icons = { goal: goalIcon, shield: growthDevelopmentIcon, link: transparentProcessIcon, database: clientCentricIcon };
-  const src = icons[type];
-
-  return (
-    <span
-      aria-hidden="true"
-      className="block h-[23px] w-[23px] bg-white"
-      style={{
-        WebkitMaskImage: `url("${src}" )`,
-        WebkitMaskRepeat: "no-repeat",
-        WebkitMaskPosition: "center",
-        WebkitMaskSize: "contain",
-        maskImage: `url("${src}" )`,
-        maskRepeat: "no-repeat",
-        maskPosition: "center",
-        maskSize: "contain",
-      }}
-    />
-  );
-}
 export default AboutStory;
