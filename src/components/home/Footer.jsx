@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import deltazLogo from "../../assets/Deltaz Logo.svg";
 import deltazLogoLight from "../../assets/Deltaz logo light.png";
 
@@ -19,22 +21,22 @@ const socialLinks = [
 ];
 
 const quickLinks = [
-  "Home",
-  "About Us",
-  "Our Services",
-  "How We Work",
-  "Case Studies",
-  "Blog",
-  "Contact",
+  { label: "Home", to: "/" },
+  { label: "About Us", to: "/about" },
+  { label: "Our Services", to: "/services" },
+  { label: "How We Work", to: "/#how-we-work" },
+  { label: "Case Studies", to: "/#success-stories" },
+  { label: "Blog", to: "/#insights" },
+  { label: "Contact", to: "/contact" },
 ];
 
 const services = [
-  "SEO Optimization",
-  "Google Ads",
-  "Branding",
-  "Social Media Marketing",
-  "Content Marketing",
-  "Website Design & Development",
+  { label: "SEO Optimization", to: "/services/seo" },
+  { label: "Google Ads", to: "/services#services-demand" },
+  { label: "Branding", to: "/services/branding" },
+  { label: "Social Media Marketing", to: "/services/social-media-marketing" },
+  { label: "Content Marketing", to: "/services/content-marketing" },
+  { label: "Website Design & Development", to: "/services#services-approach" },
 ];
 
 function MaskedIcon({ src, className = "" }) {
@@ -175,15 +177,15 @@ const Footer = () => {
 
             <ul className="space-y-[14px]">
               {quickLinks.map((item) => (
-                <li key={item}>
-                  <a
-                    href="#"
+                <li key={item.label}>
+                  <Link
+                    to={item.to}
                     className={`inline-block origin-left font-normal transition-all duration-200 hover:scale-[1.06] hover:!text-[#008E98] ${
                       isLight ? "text-[13px]" : "text-[13px]"
                     } ${bodyColor}`}
                   >
-                    {item}
-                  </a>
+                    {item.label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -200,15 +202,15 @@ const Footer = () => {
 
             <ul className="space-y-[14px]">
               {services.map((item) => (
-                <li key={item}>
-                  <a
-                    href="#"
+                <li key={item.label}>
+                  <Link
+                    to={item.to}
                     className={`inline-block origin-left font-normal transition-all duration-200 hover:scale-[1.06] hover:!text-[#008E98] ${
                       isLight ? "text-[13px]" : "text-[13px]"
                     } ${bodyColor}`}
                   >
-                    {item}
-                  </a>
+                    {item.label}
+                  </Link>
                 </li>
               ))}
             </ul>

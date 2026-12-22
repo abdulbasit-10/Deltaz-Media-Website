@@ -4,7 +4,7 @@ import BeOurNextConversation from "../components/be-our-next/BeOurNextConversati
 import BeOurNextDistribution from "../components/be-our-next/BeOurNextDistribution";
 import BeOurNextGuests from "../components/be-our-next/BeOurNextGuests";
 import BeOurNextCTA from "../components/be-our-next/BeOurNextCTA";
-
+import PersonalBrandEquity from "../components/be-our-next/PersonalBrandEquity";
 function BeOurNext() {
   return (
     <>
@@ -13,6 +13,7 @@ function BeOurNext() {
       <BeOurNextConversation />
       <BeOurNextDistribution />
       <BeOurNextGuests />
+      <PersonalBrandEquity />
       <BeOurNextCTA />
     </>
   );

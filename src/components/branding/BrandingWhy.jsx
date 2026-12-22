@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import audienceIcon from "../../assets/target audience.png";
 import conversationsIcon from "../../assets/news.png";
 import authorityIcon from "../../assets/Expertise.png";
@@ -16,7 +18,7 @@ function BrandingWhy() {
           <p className="font-['Inter'] text-[8px] font-bold uppercase tracking-[0.1em] text-[#00C5B5]">QUALITY OVER VOLUME</p>
           <h2 className="mt-3 font-['Plus_Jakarta_Sans'] text-[clamp(23px,3vw,30px)] font-extrabold leading-[1.12]">The Quality of the Audience Matters More Than the Size.</h2>
           <p className="mt-4 text-[10px] leading-[1.6] text-[#B4CDCE] sm:text-[11px]">For a CEO, 500 relevant decision-makers can be far more valuable than thousands of followers with no connection to your target opportunities.</p>
-          <a href="/contact" className="mt-5 flex items-center justify-center rounded-[7px] bg-[#00C5B5] px-4 py-3 font-['Arimo'] text-[10px] font-bold !text-[#032D31]">Define Your Personal Brand Strategy</a>
+          <Link to="/contact" className="mt-5 flex items-center justify-center rounded-[7px] bg-[#00C5B5] px-4 py-3 font-['Arimo'] text-[10px] font-bold !text-[#032D31]">Define Your Personal Brand Strategy</Link>
         </article>
         <div className="space-y-3">
           {points.map(([icon, title, text]) => (

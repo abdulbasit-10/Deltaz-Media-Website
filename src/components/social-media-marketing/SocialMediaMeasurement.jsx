@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import reachIcon from "../../assets/reach.png";
 import engagementIcon from "../../assets/engagement rate.png";
 import followerIcon from "../../assets/follower growth.png";
@@ -41,9 +43,9 @@ function SocialMediaMeasurement() {
             <p className="mt-4 text-[10px] leading-[1.6] text-[#B4CDCE] sm:text-[11px]">
               Deltaz measures social media work by real business outcomes — lead enquiries, audience trust, site conversions, and long-term brand authority.
             </p>
-            <a href="/contact" className="mt-5 inline-flex items-center gap-2 font-['Arimo'] text-[10px] font-bold text-[#00C5B5]">
+            <Link to="/contact" className="mt-5 inline-flex items-center gap-2 font-['Arimo'] text-[10px] font-bold text-[#00C5B5]">
               Get Started With Deltaz <span aria-hidden="true">→</span>
-            </a>
+            </Link>
           </article>
 
           <div className="grid gap-3 sm:grid-cols-2">

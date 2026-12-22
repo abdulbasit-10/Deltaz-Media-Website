@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import visibilityIcon from "../../assets/visibility.png";
 import rankingsIcon from "../../assets/keywords.png";
 import trafficIcon from "../../assets/website traffic.png";
@@ -26,7 +28,7 @@ function SEOImpact() {
           <p className="mt-3 text-[9px] leading-[1.6] text-[#B4CDCE] sm:text-[10px]">
             Rankings are an indicator. Growth is the true objective. The goal is not just more traffic for the sake of traffic — it is about getting relevant demand to reach your business.
           </p>
-          <a href="/contact" className="mt-4 inline-flex rounded-full bg-[#00C5B5] px-4 py-2.5 font-['Inter'] text-[8px] font-semibold text-[#032D31] hover:bg-[#22D6C7]">WORK WITH DELTAZ</a>
+          <Link to="/contact" className="mt-4 inline-flex rounded-full bg-[#00C5B5] px-4 py-2.5 font-['Inter'] text-[8px] font-semibold text-[#032D31] hover:bg-[#22D6C7]">WORK WITH DELTAZ</Link>
         </article>
 
         <div>

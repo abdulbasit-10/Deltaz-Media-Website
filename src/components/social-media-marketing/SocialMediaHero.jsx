@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import arrowIcon from "../../assets/meteor-icons_arrow-up-right (white).png";
 
 function SocialMediaHero() {
@@ -58,19 +60,19 @@ function SocialMediaHero() {
         </p>
 
         <div className="mt-5 flex w-full flex-col items-center justify-center gap-[10px] sm:w-auto sm:flex-row">
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="group inline-flex min-h-11 w-full max-w-[330px] items-center justify-center gap-2 rounded-full border border-[#0AA5B3] bg-[#0AA5B3] px-[18px] py-3 font-['Inter'] text-[12px] font-semibold text-white shadow-[0_5px_12px_rgba(10,165,179,0.20)] transition-all duration-200 ease-out hover:border-white hover:bg-[#10899A] hover:shadow-[0_0_20px_rgba(32,185,68,0.24)] sm:min-h-[40px] sm:w-auto sm:max-w-none sm:py-2"
           >
             <span>Let&apos;s Build Your Growth Strategy</span>
             <img src={arrowIcon} alt="" aria-hidden="true" className="h-[15px] w-[15px] shrink-0 object-contain transition-transform duration-200 group-hover:translate-x-[2px] group-hover:-translate-y-[2px]" />
-          </a>
-          <a
-            href="/#success-stories"
+          </Link>
+          <Link
+            to="/#success-stories"
             className="inline-flex min-h-11 w-full max-w-[330px] items-center justify-center rounded-full border border-white bg-transparent px-8 py-3 font-['Inter'] text-[12px] font-bold text-white transition-all duration-200 ease-out hover:border-white hover:bg-[#10899A] hover:shadow-[0_0_20px_rgba(32,185,68,0.24)] sm:min-h-[40px] sm:w-auto sm:max-w-none sm:min-w-[145px] sm:py-2"
           >
             See Our Work
-          </a>
+          </Link>
         </div>
       </div>
 

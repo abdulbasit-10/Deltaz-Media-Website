@@ -103,11 +103,11 @@ function Whychoose() {
                 <CapabilityIcon type={capability.icon} />
               </span>
 
-              <h3 className="mt-4 text-[18px] font-bold leading-[1.25] sm:text-[19px]">
+              <h3 className="mt-4 text-[18px] font-bold leading-[1.25] sm:text-[22px]">
                 {capability.title}
               </h3>
 
-              <p className="mt-2 text-[12px] leading-[1.45] text-[#536164]">
+              <p className="mt-2 sm:text-[16px] text-[14px] leading-[1.45] text-[#536164]">
                 {capability.description}
               </p>
             </article>

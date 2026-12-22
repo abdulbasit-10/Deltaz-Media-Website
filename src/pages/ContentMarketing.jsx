@@ -1,18 +1,19 @@
 import ContentHero from "../components/content-marketing/ContentHero";
 import ContentApproach from "../components/content-marketing/ContentApproach";
-import ContentPillars from "../components/content-marketing/ContentPillars";
+import ServiceCards from "../components/services/ServiceCards";
 import ContentResearch from "../components/content-marketing/ContentResearch";
 import ContentMethodology from "../components/content-marketing/ContentMethodology";
 import ContentPerformance from "../components/content-marketing/ContentPerformance";
 import ContentAdvantage from "../components/content-marketing/ContentAdvantage";
 import ContentCTA from "../components/content-marketing/ContentCTA";
+import { contentMarketingServiceCards } from "../data/serviceCardSections";
 
 function ContentMarketing() {
   return (
     <>
       <ContentHero />
       <ContentApproach />
-      <ContentPillars />
+      <ServiceCards {...contentMarketingServiceCards} />
       <ContentResearch />
       <ContentMethodology />
       <ContentPerformance />

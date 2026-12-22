@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 const services = [
   ["Content Marketing", "/services/content-marketing"],
   ["SEO Search Strategy", "/services/seo", true],
@@ -22,14 +24,14 @@ function SEOEcosystem() {
         </p>
         <nav aria-label="Related services" className="mt-7 flex flex-wrap justify-center gap-2">
           {services.map(([label, href, active]) => (
-            <a
+            <Link
               key={label}
-              href={href}
+              to={href}
               aria-current={active ? "page" : undefined}
               className="rounded-full border border-[#E0EEEE] bg-white px-4 py-2 font-['Inter'] text-[9px] font-medium text-[#12343A] transition-colors duration-200 hover:border-[#0A4B4D] hover:bg-[#0A4B4D] hover:!text-white"
             >
               {label}
-            </a>
+            </Link>
           ))}
         </nav>
       </div>

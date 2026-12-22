@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import foundImage from "../../assets/services-be-found.jpg";
 import demandImage from "../../assets/services-create-demand.jpg";
 import relevantImage from "../../assets/services-stay-relevant.jpg";
@@ -129,8 +131,8 @@ function Services() {
           ))}
         </div>
 
-        <a
-          href="/services"
+        <Link
+          to="/services"
           className="group mx-auto inline-flex items-center gap-[10px] rounded-full bg-services-button px-[25px] py-[14px] font-['Plus_Jakarta_Sans'] text-base font-medium text-white shadow-[0_0_25px_#24545a66] transition-colors hover:bg-[#0a7078] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-services-link motion-reduce:transition-none"
         >
           <span>Explore All Services</span>
@@ -140,7 +142,7 @@ function Services() {
             aria-hidden="true"
             className="block h-6 w-6 shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5 motion-reduce:transition-none"
           />
-        </a>
+        </Link>
       </div>
     </section>
   );
@@ -175,9 +177,9 @@ function ServiceCard({ service }) {
 
         <div className="flex flex-col items-start gap-1">
           {service.links.map((link) => (
-            <a
+            <Link
               key={link.label}
-              href={link.href}
+              to={link.href}
               className="group/link inline-flex items-center gap-[10px] rounded-full font-['Inter'] text-base font-medium leading-normal text-services-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-services-accent"
             >
               <span>{link.label}</span>
@@ -187,7 +189,7 @@ function ServiceCard({ service }) {
                 aria-hidden="true"
                 className="block h-6 w-6 shrink-0 transition-transform group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5 motion-reduce:transition-none"
               />
-            </a>
+            </Link>
           ))}
         </div>
       </div>

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import arrowIcon from "../../assets/meteor-icons_arrow-up-right (white).png";
 
 function BrandingHero() {
@@ -86,8 +88,8 @@ function BrandingHero() {
             min-[420px]:w-auto min-[420px]:flex-row
           "
         >
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="
               group inline-flex min-h-[40px]
               w-full max-w-[300px] items-center justify-center gap-[8px]
@@ -111,10 +113,10 @@ function BrandingHero() {
                 group-hover:-translate-y-[2px]
               "
             />
-          </a>
+          </Link>
 
-          <a
-            href="/#success-stories"
+          <Link
+            to="/#success-stories"
             className="
               inline-flex min-h-[40px]
               w-full max-w-[300px] items-center justify-center
@@ -126,7 +128,7 @@ function BrandingHero() {
             "
           >
             See Our Work
-          </a>
+          </Link>
         </div>
       </div>
     </section>

@@ -1,8 +1,11 @@
-import leadIcon from "../../assets/Lead Genration.png";
-import growthIcon from "../../assets/Growth.png";
-import marketingIcon from "../../assets/Marketing.png";
-import performanceIcon from "../../assets/Peroformance.png";
-import wavesImage from "../../assets/Waves for hero section.png";
+import { Link } from "react-router-dom";
+
+import backgroundImage from "../../assets/services-performance-background.png";
+import leadIcon from "../../assets/services-performance-lead-icon.svg";
+import chartIcon from "../../assets/services-performance-chart-icon.svg";
+import arrowIcon from "../../assets/services-performance-arrow.svg";
+import megaphoneIcon from "../../assets/services-performance-megaphone.svg";
+import checkIcon from "../../assets/services-performance-check.svg";
 
 const services = [
   {
@@ -10,13 +13,16 @@ const services = [
     label: "Create Demand",
     icon: leadIcon,
     description:
-      "We help create systems that turn interest into real conversations—connecting you with people who are most likely to become customers.",
+      "We help create systems that turn interest into real conversations.",
+    supportingText:
+      "Depending on your business and audience, that can include:",
     features: [
       "LinkedIn Lead Generation",
       "Cold Outreach Systems",
       "Meta Lead Generation",
-      "High-Converting Landing Pages",
-      "Growth Funnels & Nurturing",
+      "Landing Pages",
+      "Growth Funnels",
+      "Lead Nurturing Strategy",
     ],
     button: "Explore Lead Gen",
     href: "/services/lead-generation",
@@ -24,27 +30,20 @@ const services = [
   {
     title: "Performance Marketing",
     label: "Create Demand",
-    icon: growthIcon,
-    description:
-      "Every campaign should have a clear job: Generate awareness, capture demand, bring in qualified leads, drive sales, or retarget effectively.",
-    channels:
-      "Meta Ads (Facebook & Instagram), Google Search, Shopping, YouTube Ads & Retargeting.",
-    button: "Explore Performance Ads",
+    icon: chartIcon,
+    description: "Every campaign should have a clear job.",
+    supportingText:
+      "We use Meta and Google advertising to build campaigns around the outcomes your business actually cares about.",
+    button: "Explore Performance Marketing",
     href: "/services/performance-marketing",
   },
   {
     title: "Social Media Marketing",
     label: "Stay Relevant",
-    icon: marketingIcon,
+    icon: megaphoneIcon,
     description:
-      "Don’t just keep posting. Give people a reason to pay attention. We build social media strategies that connect content with bigger business objectives.",
-    features: [
-      "Strategy & Creative Direction",
-      "Short-form Video & Motion Design",
-      "Community Management",
-      "Account Management & Analytics",
-    ],
-    button: "Explore Social Media",
+      "From strategy and creative direction to content creation, video, design, account management, community engagement, and reporting, we help make sure your social presence is doing more than filling empty spaces on your content calendar.",
+    button: "Explore Social Media Marketing",
     href: "/services/social-media-marketing",
   },
 ];
@@ -54,285 +53,55 @@ function ServicesPerformance() {
     <section
       id="services-demand"
       aria-labelledby="demand-heading"
-      className="
-        relative isolate overflow-hidden
-        bg-[#032D2C]
-        px-5 py-12
-        font-['Plus_Jakarta_Sans']
-        text-white
-        sm:px-8 sm:py-[60px]
-      "
+      className="relative isolate overflow-hidden border-t border-[#00bfaf33] bg-[#032b2b] px-5 pb-16 pt-16 font-['Plus_Jakarta_Sans'] text-white sm:px-8 sm:pb-20 sm:pt-20 lg:px-20 lg:pb-[128px] lg:pt-[129px]"
+      style={{
+        backgroundImage:
+          "linear-gradient(90deg,rgba(0,191,175,.04) 2.7778%,rgba(0,191,175,0) 2.7778%),linear-gradient(180deg,rgba(0,191,175,.04) 2.7778%,rgba(0,191,175,0) 2.7778%),linear-gradient(90deg,#032b2b 0%,#032b2b 100%)",
+      }}
     >
-      {/* Soft central glow */}
-      <div
-        aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          left-1/2 top-[20px] -z-10
-          h-[450px] w-[650px]
-          -translate-x-1/2
-          rounded-full
-          bg-[#007F78]/15
-          blur-[100px]
-        "
-      />
-
-      {/* Background waves */}
       <img
-        src={wavesImage}
+        src={backgroundImage}
         alt=""
         aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          left-0 top-1/2 -z-10
-          h-auto w-full -translate-y-1/2
-          opacity-75
-        "
+        className="pointer-events-none absolute inset-0 -z-10 h-full w-full object-cover opacity-30"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_50%_30%,rgba(8,230,207,0.12),transparent_58%)]"
       />
 
-      <div
-        className="mx-auto w-full max-w-[1000px]"
-      >
-        {/* Section heading */}
-        <div
-          className="flex flex-col items-center text-center"
+      <div className="relative mx-auto flex w-full max-w-[1280px] flex-col items-center gap-10 sm:gap-12 lg:gap-16">
+        <h2
+          id="demand-heading"
+          className="text-center font-['Manrope'] text-[30px] font-extrabold leading-tight tracking-[-0.035em] sm:text-[38px] lg:text-[48px] lg:leading-[48px]"
         >
-          <div
-            className="
-              inline-flex items-center gap-[6px]
-              rounded-full
-              border border-[#00756F]
-              bg-[#004D49]/80
-              px-[12px] py-[5px]
-              font-['Inter']
-              text-[9px] font-bold
-              uppercase tracking-[0.08em]
-              text-[#00D5C3]
-            "
-          >
-            <MaskedIcon
-              src={performanceIcon}
-              className="h-[10px] w-[10px]"
-            />
+          Create Demand. Stay Relevant.
+        </h2>
 
-            <span>Performance &amp; Social</span>
-          </div>
-
-          <h2
-            id="demand-heading"
-            className="
-              mt-[14px]
-              font-['Manrope']
-              text-[28px] font-extrabold
-              leading-[1.2] tracking-[-0.035em]
-              sm:text-[34px]
-            "
-          >
-            Create Demand. Stay Relevant.
-          </h2>
-
-          <p
-            className="
-              mt-[12px] max-w-[650px]
-              text-[12px] font-normal
-              leading-[1.65]
-              text-[#7FA7A7]
-              sm:text-[13px]
-            "
-          >
-            Attention is useful. Business opportunities are better. Turn
-            casual interest into high-intent customer conversations.
-          </p>
+        <div className="grid w-full gap-5 lg:grid-cols-2 lg:gap-[52px]">
+          <SummaryCard
+            label="Create Demand."
+            title="Attention Is Useful For Better Business Opportunities."
+            points={[
+              "Getting people to see your business is one thing.",
+              "Giving the right people a reason to take the next step is another.",
+              "We build lead generation and paid marketing strategies designed to connect your business with people who are most likely to become customers—not just another number on your analytics dashboard.",
+            ]}
+          />
+          <SummaryCard
+            label="Stay Relevant."
+            title="Give People a Reason to Pay Attention To Your Social Media"
+            points={[
+              "Being active on social media isn't the same as building a presence.",
+              "If your content isn't helping people understand your business, remember your brand, or trust what you do, then posting more won't necessarily solve the problem.",
+              "We help businesses build social media strategies that connect content with a bigger objective.",
+            ]}
+          />
         </div>
 
-        {/* Service cards */}
-        <div
-          className="
-            mt-8 grid grid-cols-1 gap-5
-            lg:mt-10 lg:grid-cols-3
-          "
-        >
+        <div className="grid w-full gap-5 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
           {services.map((service) => (
-            <article
-              key={service.title}
-              className="
-                flex min-w-0 flex-col
-                rounded-[18px]
-                border border-[#07514E]
-                bg-[linear-gradient(145deg,rgba(5,65,63,0.88)_0%,rgba(3,45,44,0.75)_100%)]
-                p-[22px]
-              "
-            >
-              {/* Service icon */}
-              <div
-                className="
-                  flex h-[36px] w-[36px]
-                  items-center justify-center
-                  rounded-[12px]
-                  border border-[#00756F]
-                  bg-[#00514D]
-                  text-[#00D5C3]
-                "
-              >
-                <MaskedIcon
-                  src={service.icon}
-                  className="h-[19px] w-[19px]"
-                />
-              </div>
-
-              <p
-                className="
-                  mt-[18px]
-                  font-['Inter']
-                  text-[9px] font-bold
-                  uppercase tracking-[0.09em]
-                  text-[#00DECC]
-                "
-              >
-                {service.label}
-              </p>
-
-              <h3
-                className="
-                  mt-[8px]
-                  font-['Manrope']
-                  text-[18px] font-bold
-                  leading-[1.3] tracking-[-0.02em]
-                "
-              >
-                {service.title}
-              </h3>
-
-              <p
-                className="
-                  mt-[10px]
-                  text-[11px] font-normal
-                  leading-[1.6]
-                  text-[#82A6A6]
-                "
-              >
-                {service.description}
-              </p>
-
-              {/* Features or advertising channels */}
-              <div
-                className="mb-[24px] mt-[18px]"
-              >
-                {service.features && (
-                  <ul
-                    className="space-y-[7px]"
-                  >
-                    {service.features.map((feature) => (
-                      <li
-                        key={feature}
-                        className="
-                          flex items-start gap-[7px]
-                          text-[10px] leading-[1.5]
-                          text-[#C8E2E1]
-                        "
-                      >
-                        <svg
-                          viewBox="0 0 16 16"
-                          fill="none"
-                          stroke="currentColor"
-                          strokeWidth="1.7"
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          aria-hidden="true"
-                          className="
-                            mt-[2px] h-[11px] w-[11px]
-                            shrink-0 text-[#00DECC]
-                          "
-                        >
-                          <path
-                            d="m3 8 3 3 7-7"
-                          />
-                        </svg>
-
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-
-                {service.channels && (
-                  <div
-                    className="
-                      rounded-[12px]
-                      border border-[#064D49]
-                      bg-[#033735]/70
-                      px-[12px] py-[13px]
-                    "
-                  >
-                    <h4
-                      className="
-                        font-['Inter']
-                        text-[8px] font-bold
-                        uppercase leading-[1.5]
-                        text-[#00DECC]
-                      "
-                    >
-                      Targeted Channels:
-                    </h4>
-
-                    <p
-                      className="
-                        mt-[6px]
-                        text-[10px] font-normal
-                        leading-[1.5]
-                        text-[#B5CFCE]
-                      "
-                    >
-                      {service.channels}
-                    </p>
-                  </div>
-                )}
-              </div>
-
-              {/* Service button */}
-              <a
-                href={service.href}
-                className="
-                  group mt-auto inline-flex min-h-[36px]
-                  items-center justify-center gap-[7px]
-                  rounded-[9px]
-                  border border-[#00766F]
-                  bg-[#00504D]
-                  px-[10px] py-[9px]
-                  font-['Inter']
-                  text-[9px] font-bold
-                  uppercase tracking-[0.03em]
-                  !text-white
-                  transition-colors duration-200
-                  hover:border-[#00AD9F]
-                  hover:bg-[#00665F]
-                  focus-visible:outline-2
-                  focus-visible:outline-offset-4
-                  focus-visible:outline-[#00D5C3]
-                "
-              >
-                <span>{service.button}</span>
-
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.8"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                  className="
-                    h-[12px] w-[12px] shrink-0
-                    transition-transform duration-200
-                    group-hover:translate-x-[2px]
-                  "
-                >
-                  <path
-                    d="M5 12h14M13 6l6 6-6 6"
-                  />
-                </svg>
-              </a>
-            </article>
+            <ServiceCard key={service.title} service={service} />
           ))}
         </div>
       </div>
@@ -340,22 +109,82 @@ function ServicesPerformance() {
   );
 }
 
-function MaskedIcon({ src, className = "" }) {
+function SummaryCard({ label, title, points }) {
   return (
-    <span
-      aria-hidden="true"
-      className={`block bg-current ${className}`}
-      style={{
-        WebkitMaskImage: `url("${src}")`,
-        WebkitMaskRepeat: "no-repeat",
-        WebkitMaskPosition: "center",
-        WebkitMaskSize: "contain",
-        maskImage: `url("${src}")`,
-        maskRepeat: "no-repeat",
-        maskPosition: "center",
-        maskSize: "contain",
-      }}
-    />
+    <article className="flex min-h-[220px] flex-col justify-center gap-[10px] rounded-[12px] border border-[#00bfaf33] bg-white/[0.15] p-5 backdrop-blur-[8px] sm:p-6 lg:h-[296px]">
+      <p className="font-['Manrope'] text-[13px] font-extrabold leading-5 text-[#08e6cf] sm:text-[14px]">
+        {label}
+      </p>
+      <h3 className="font-['Manrope'] text-[22px] font-extrabold leading-[1.25] tracking-[-0.035em] sm:text-[26px] lg:text-[28px] lg:leading-[35px]">
+        {title}
+      </h3>
+      <ul className="ml-[21px] list-disc space-y-1 font-['Manrope'] text-[12px] font-medium leading-[1.55] tracking-[-0.007em] text-[#d1d5db] sm:text-[13px] sm:leading-[22px] lg:text-[14px]">
+        {points.map((point) => (
+          <li key={point}>{point}</li>
+        ))}
+      </ul>
+    </article>
+  );
+}
+
+function ServiceCard({ service }) {
+  return (
+    <article className="flex min-w-0 flex-col justify-between rounded-[24px] border border-[#00bfaf33] bg-[linear-gradient(180deg,rgba(5,72,74,0.3)_0%,rgba(12,171,176,0.3)_100%)] p-6 backdrop-blur-[8px] sm:p-7 lg:h-[528px] lg:p-[33px]">
+      <div className="pb-6 lg:pb-8">
+        <span className="flex h-12 w-12 items-center justify-center rounded-[16px] border border-[#08e6cf4d] bg-[#08e6cf26]">
+          <img src={service.icon} alt="" aria-hidden="true" />
+        </span>
+
+        <p className="mt-4 font-['Inter'] text-[11px] font-bold uppercase leading-4 tracking-[0.1em] text-[#08e6cf] sm:text-[12px]">
+          {service.label}
+        </p>
+
+        <h3 className="mt-2 font-['Manrope'] text-[21px] font-bold leading-[1.35] text-white sm:text-[22px] lg:text-[24px] lg:leading-8">
+          {service.title}
+        </h3>
+
+        <p className="mt-3 font-['Manrope'] text-[13px] leading-5 text-[#d1d5db] sm:text-[14px]">
+          {service.description}
+        </p>
+
+        {service.supportingText && (
+          <p className="mt-3 font-['Manrope'] text-[13px] font-semibold leading-5 text-[#d1d5db] sm:text-[14px]">
+            {service.supportingText}
+          </p>
+        )}
+
+        {service.features && (
+          <ul className="mt-2 flex flex-col gap-[7px]">
+            {service.features.map((feature) => (
+              <li
+                key={feature}
+                className="flex items-center gap-2 font-['Inter'] text-[11px] leading-4 text-[#d1d5db] sm:text-[12px]"
+              >
+                <img
+                  src={checkIcon}
+                  alt=""
+                  aria-hidden="true"
+                />
+                {feature}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+
+      <Link
+        to={service.href}
+        className="group flex min-h-[48px] w-full items-center justify-center gap-2 rounded-[12px] border border-[#08e6cf4d] bg-[#05484a] px-4 py-[15px] font-['Outfit'] text-[10px] font-bold uppercase tracking-[0.05em] !text-white transition-colors duration-200 hover:bg-[#076063] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#08e6cf] sm:text-[11px] lg:text-[12px]"
+      >
+        <span>{service.button}</span>
+        <img
+          src={arrowIcon}
+          alt=""
+          aria-hidden="true"
+          className="transition-transform duration-200 group-hover:translate-x-1"
+        />
+      </Link>
+    </article>
   );
 }
 

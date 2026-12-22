@@ -7,7 +7,7 @@ function WhoWeHelp() {
     <>
       <WhoWeHelpHero />
       <WhoWeHelpAudience />
-      <WhoWeHelpSMEs />
+      {/* <WhoWeHelpSMEs /> */}
     </>
   );
 }

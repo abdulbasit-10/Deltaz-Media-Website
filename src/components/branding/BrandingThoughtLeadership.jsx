@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import linkedinIcon from "../../assets/Linkedin strategy.png";
 import articleIcon from "../../assets/article.png";
 import insightsIcon from "../../assets/insights.png";
@@ -28,7 +30,7 @@ function BrandingThoughtLeadership() {
           </div>
           <div className="mt-5 flex flex-col items-start justify-between gap-4 border-t border-[#E7EEEE] pt-5 sm:flex-row sm:items-center">
             <p className="text-[9px] text-[#678187]">One conversation about a business challenge can produce a LinkedIn post, article, newsletter, and video script.</p>
-            <a href="/contact" className="rounded-[7px] bg-[#062F34] px-4 py-3 font-['Arimo'] text-[9px] font-bold !text-white">Turn Expertise Into Thought Leadership&nbsp; →</a>
+            <Link to="/contact" className="rounded-[7px] bg-[#062F34] px-4 py-3 font-['Arimo'] text-[9px] font-bold !text-white">Turn Expertise Into Thought Leadership&nbsp; →</Link>
           </div>
         </div>
       </div>

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import linkedinIcon from "../../assets/Linkedin strategy.png";
 import crossPlatformIcon from "../../assets/cross platform.png";
 
@@ -74,7 +76,7 @@ function BrandingServices() {
               <ul className="mt-2 grid grid-cols-2 gap-x-4 gap-y-2 text-[9px] leading-[1.35] text-[#B4CDCE]">
                 {service.items.map((item) => <li key={item} className="before:mr-1 before:text-[#00C5B5] before:content-['✓']">{item}</li>)}
               </ul>
-              <a href="/contact" className="mt-6 flex items-center justify-center rounded-[6px] bg-[#104F52] px-4 py-3 font-['Arimo'] text-[10px] font-bold text-white transition hover:bg-[#12666A]">{service.button}<span className="ml-2">→</span></a>
+              <Link to="/contact" className="mt-6 flex items-center justify-center rounded-[6px] bg-[#104F52] px-4 py-3 font-['Arimo'] text-[10px] font-bold text-white transition hover:bg-[#12666A]">{service.button}<span className="ml-2">→</span></Link>
             </article>
           ))}
         </div>

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import blackArrow from "../../assets/meteor-icons arrow-up-right (black).png";
 import whiteArrow from "../../assets/meteor-icons_arrow-up-right (white).png";
 
@@ -87,8 +89,8 @@ function ContentCTA() {
             sm:w-auto sm:flex-row
           "
         >
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="
               group inline-flex min-h-[40px]
               w-full max-w-[280px]
@@ -144,10 +146,10 @@ function ContentCTA() {
                 "
               />
             </span>
-          </a>
+          </Link>
 
-          <a
-            href="/#success-stories"
+          <Link
+            to="/#success-stories"
             className="
               inline-flex min-h-[40px]
               w-full max-w-[280px]
@@ -169,7 +171,7 @@ function ContentCTA() {
             "
           >
             See What We’ve Achieved
-          </a>
+          </Link>
         </div>
       </div>
     </section>

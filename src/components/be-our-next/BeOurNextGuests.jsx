@@ -1,33 +1,50 @@
 import foundersIcon from "../../assets/Founders.png";
 import startupIcon from "../../assets/Startup.png";
 import leadershipIcon from "../../assets/leadership.png";
+// Change these three to your real file names:
+import entrepreneurIcon from "../../assets/leadership.png";
+import businessLeaderIcon from "../../assets/leadership.png";
+import creatorIcon from "../../assets/leadership.png";
 
 const guestTypes = [
-  [foundersIcon, "CEOs & Founders", "Share the decisions, experiences, and lessons behind the business you’re building in the UAE and beyond."],
+  [foundersIcon, "CEOs & Founders", "Share the decisions, experiences, and lessons behind the business you’re building."],
   [startupIcon, "Startup Owners", "Talk about the idea, challenge, pivot, or opportunity that brought your startup to life."],
-  [leadershipIcon, "Industry Experts", "Bring your perspective, expertise, and predictions to the conversation, inspiring peers and future builders."],
+  [entrepreneurIcon, "Entrepreneurs", "Tell us what building a business has taught you that no textbook could."],
+  [leadershipIcon, "Industry Experts", "Bring your perspective, expertise, and predictions to the conversation."],
+  [businessLeaderIcon, "Business Leaders", "Talk leadership, growth, change, and the realities behind your role."],
+  [creatorIcon, "Creators & Professionals", "Share the experience and expertise that shaped your career."],
 ];
 
 function BeOurNextGuests() {
   return (
-    <section className="bg-[#F2F9F8] px-5 py-14 font-['Manrope'] text-[#12383C] sm:px-8 sm:py-16">
-      <div className="mx-auto max-w-[850px]">
-        <header className="text-center">
-          <p className="font-['Inter'] text-[8px] font-bold uppercase tracking-[0.1em] text-[#23676B]">Ideal Guests</p>
-          <h2 className="mx-auto mt-2 max-w-[560px] font-['Arimo'] text-[clamp(24px,3.6vw,32px)] font-bold leading-[1.1]">
-            Who Should Be Sitting Across
-            <span className="block">From Us?</span>
+    <section
+      aria-labelledby="guests-heading"
+      className="bg-[#F2F9F8] px-5 py-14 font-['Manrope'] text-[#12383C] sm:px-8 sm:py-16 lg:p-20"
+    >
+      <div className="mx-auto flex w-full max-w-[1280px] flex-col items-center gap-[38px] lg:px-8">
+        <header className="w-full max-w-[768px] text-center">
+          <h2
+            id="guests-heading"
+            className="mx-auto max-w-[600px] font-['Plus_Jakarta_Sans'] text-[clamp(2rem,3.9vw,3.5rem)] font-extrabold leading-[1.05] tracking-[-0.03em]"
+          >
+            Who Should Be Sitting Across From Us?
           </h2>
-          <p className="mt-3 text-[10px] text-[#71858A] sm:text-[11px]">If You’ve Built Something, Learned Something or Have Something Worth Saying — You.</p>
+          <p className="pt-2 font-['Plus_Jakarta_Sans'] text-sm leading-6 text-[#3d5559] sm:text-base">
+            If You’ve Built Something, Learned Something or Have Something Worth
+            Saying — You.
+          </p>
         </header>
 
-        <div className="mt-9 grid gap-4 md:grid-cols-3">
+        <ul className="grid w-full auto-rows-fr grid-cols-1 gap-x-7 gap-y-[14px] sm:grid-cols-2 lg:grid-cols-3">
           {guestTypes.map(([icon, title, description]) => (
-            <article key={title} className="rounded-[10px] border border-[#EBF0EF] bg-white p-4 shadow-[0_10px_16px_rgba(24,60,65,0.12)] sm:p-5">
-              <span className="flex h-[30px] w-[30px] items-center justify-center rounded-[8px] bg-[#C6F0EB]">
+            <li
+              key={title}
+              className="flex min-h-[200px] flex-col items-start rounded-[16px] bg-white p-6 shadow-[0_14px_30px_rgba(11,46,51,0.10)] lg:min-h-[242px] lg:p-7"
+            >
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[12px] bg-[#C6F0EB]">
                 <span
                   aria-hidden="true"
-                  className="h-[15px] w-[15px] bg-black"
+                  className="h-6 w-6 bg-[#0b3b40]"
                   style={{
                     WebkitMaskImage: `url("${icon}")`,
                     WebkitMaskRepeat: "no-repeat",
@@ -40,11 +57,15 @@ function BeOurNextGuests() {
                   }}
                 />
               </span>
-              <h3 className="mt-4 font-['Arimo'] text-[12px] font-bold">{title}</h3>
-              <p className="mt-2 text-[9px] leading-[1.55] text-[#71858A]">{description}</p>
-            </article>
+              <h3 className="mt-6 font-['Manrope'] text-lg font-bold leading-6">
+                {title}
+              </h3>
+              <p className="mt-2 font-['Manrope'] text-[13px] leading-[1.6] text-[#5f7377]">
+                {description}
+              </p>
+            </li>
           ))}
-        </div>
+        </ul>
       </div>
     </section>
   );

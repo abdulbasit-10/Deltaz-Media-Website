@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import heroBackground from "../../assets/home-hero-background.jpg";
 import arrowIcon from "../../assets/home-hero-arrow.svg";
 import dot from "../../assets/home-hero-dot.svg";
@@ -75,13 +77,13 @@ function Hero() {
             </p>
           </div>
 
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="group inline-flex items-center justify-center gap-[10px] rounded-full bg-[#0e7c86] px-[25px] py-[14px] font-['Plus_Jakarta_Sans'] text-[16px] font-semibold leading-normal text-white transition-colors hover:bg-[#10919c] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             <span>Let’s Build Your Growth Strategy</span>
             <img src={arrowIcon} alt="" aria-hidden="true" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

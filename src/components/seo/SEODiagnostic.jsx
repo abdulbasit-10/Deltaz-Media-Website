@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import visibilityIcon from "../../assets/visibility.png";
 import keywordsIcon from "../../assets/keywords.png";
 import competitorIcon from "../../assets/performance.png";
@@ -24,7 +26,7 @@ function SEODiagnostic() {
           <h2 className="mt-4 font-['Arimo'] text-[clamp(23px,3.2vw,32px)] font-bold leading-[1.12]">SEO Starts With Understanding Your Search Landscape.</h2>
           <p className="mt-4 text-[10px] leading-[1.6] text-[#B4CDCE] sm:text-[11px]">Before we optimise anything, we need to understand where your business stands and where the opportunity exists.</p>
           <p className="mt-4 text-[10px] leading-[1.6] text-[#B4CDCE] sm:text-[11px]">This gives us a clear picture of where you are, where competitors are winning, and where your business can realistically compete and win.</p>
-          <a href="/contact" className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#00C5B5] px-4 py-3 font-['Inter'] text-[9px] font-semibold text-[#032D31]">Identify Your SEO Opportunities <img src={arrowIcon} alt="" className="h-3 w-3 object-contain" /></a>
+          <Link to="/contact" className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#00C5B5] px-4 py-3 font-['Inter'] text-[9px] font-semibold text-[#032D31]">Identify Your SEO Opportunities <img src={arrowIcon} alt="" className="h-3 w-3 object-contain" /></Link>
         </div>
 
         <div className="grid gap-3 sm:grid-cols-2">

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import linkedinIcon from "../../assets/Linked in.png";
 import articleIcon from "../../assets/SEO Article.png";
 import newsletterIcon from "../../assets/Newsletter.png";
@@ -103,8 +105,8 @@ function ContentResearch() {
           </div>
 
           {/* Repurposing button */}
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="
               group mt-[22px] inline-flex min-h-[36px]
               items-center justify-center gap-[7px]
@@ -143,7 +145,7 @@ function ContentResearch() {
                 d="M5 12h14M13 6l6 6-6 6"
               />
             </svg>
-          </a>
+          </Link>
         </div>
 
         {/* Content repurposing diagram */}

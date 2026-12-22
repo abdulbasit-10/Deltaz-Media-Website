@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 
 import strategyImage from "../../assets/Image for strategy.png";
 import smallBoxWaves from "../../assets/Waves for small box.png";
@@ -85,8 +86,8 @@ function SuccessStories2() {
             your marketing goals into measurable growth.
           </p>
 
-          <a
-            href="/contact"
+          <Link
+            to="/contact"
             className="
               group mt-[17px] inline-flex min-h-[36px]
               items-center justify-center gap-[7px]
@@ -115,7 +116,7 @@ function SuccessStories2() {
                 group-hover:-translate-y-[2px]
               "
             />
-          </a>
+          </Link>
         </article>
 
         {/* Right-hand cards */}
@@ -186,7 +187,7 @@ function SuccessStories2() {
             </p>
 
             <ResultLink
-              href="/services/seo"
+              to="/services/seo"
               className="mt-[16px]"
             >
               View Results
@@ -285,10 +286,10 @@ function SuccessStories2() {
   );
 }
 
-function ResultLink({ href, className = "", children }) {
+function ResultLink({ to, className = "", children }) {
   return (
-    <a
-      href={href}
+    <Link
+      to={to}
       className={`
         group inline-flex min-h-[34px]
         items-center justify-center gap-[7px]
@@ -320,7 +321,7 @@ function ResultLink({ href, className = "", children }) {
           group-hover:-translate-y-[2px]
         "
       />
-    </a>
+    </Link>
   );
 }
 

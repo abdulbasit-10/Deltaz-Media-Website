@@ -1,314 +1,78 @@
+import contentApproachImage from "../../assets/content-approach-image.jpg";
+
 function ContentApproach() {
   return (
     <section
       id="content-approach"
       aria-labelledby="content-approach-heading"
-      className="
-        w-full
-        bg-[#F2F8F8]
-        px-5 py-12
-        font-['Plus_Jakarta_Sans']
-        text-[#102329]
-        sm:px-8 sm:py-[60px]
-      "
+      className="relative isolate overflow-hidden bg-[#e8f4f5] px-5 py-12 font-['Plus_Jakarta_Sans'] text-[#032527] sm:px-8 sm:py-14 lg:px-12 lg:py-[clamp(64px,5.43vw,80px)] xl:px-20"
     >
       <div
-        className="mx-auto w-full max-w-[900px]"
-      >
-        {/* Section heading */}
-        <h2
-          id="content-approach-heading"
-          className="
-            mx-auto max-w-[650px]
-            text-center
-            font-['Plus_Jakarta_Sans']
-            text-[25px] font-extrabold
-            leading-[1.1] tracking-[-0.035em]
-            sm:text-[30px]
-          "
-        >
-          The Question Isn’t How Much
-          <br
-            className="hidden sm:block"
-          />{" "}
-          Content You Publish.
+        aria-hidden="true"
+        className="pointer-events-none absolute right-[-71px] top-[-27px] -z-10 h-[206px] w-[254px] rounded-full bg-[#00c9a70d] blur-[20px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute bottom-[-80px] left-[-120px] -z-10 h-[250px] w-[277px] rounded-full bg-[#00c9a712] blur-[20px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute right-[-80px] top-[-23px] -z-10 hidden h-[257px] w-[256px] border-[10px] border-[#0b8590] sm:block"
+      />
 
-          <span
-            className="
-              mt-[4px] block
-              font-['Arimo']
-              text-[23px] font-bold
-              leading-[1.2] tracking-[-0.02em]
-              text-[#5D7B83]
-              sm:text-[26px]
-            "
-          >
-            It’s What Your Content Is Doing for the
-            <br
-              className="hidden sm:block"
-            />{" "}
-            Business.
-          </span>
-        </h2>
-
-        <div
-          aria-hidden="true"
-          className="
-            mx-auto mt-[18px]
-            h-[3px] w-[55px]
-            rounded-full
-            bg-[#00C5A8]
-          "
-        />
-
-        {/* Comparison cards */}
-        <div
-          className="
-            mt-8 grid grid-cols-1 gap-5
-            md:mt-10 md:grid-cols-2 md:gap-6
-          "
-        >
-          {/* Publishing without strategy */}
-          <article
-            className="
-              flex min-w-0 flex-col
-              rounded-[13px]
-              border border-[#DCEFF0]
-              bg-white
-              p-6
-              shadow-[0_3px_3px_rgba(20,67,73,0.12)]
-              sm:p-7
-            "
-          >
-            <div
-              className="
-                flex h-[34px] w-[34px]
-                items-center justify-center
-                rounded-[10px]
-                bg-[#FFE2E3]
-                text-[#FF454D]
-              "
+      <div className="mx-auto flex w-full max-w-[1314px] flex-col gap-8 lg:flex-row lg:items-start lg:gap-[4.72%]">
+        <div className="flex min-w-0 flex-1 flex-col items-start gap-6 sm:gap-7">
+          <div className="flex flex-col items-start gap-[14px]">
+            <span
+              aria-hidden="true"
+              className="h-[5px] w-[56px] rounded-[3px] bg-[#0b8590]"
+            />
+            <h2
+              id="content-approach-heading"
+              className="max-w-[807px] font-['Plus_Jakarta_Sans'] text-[32px] font-extrabold leading-[1.14] tracking-[-0.035em] sm:text-[40px] xl:text-[48px] xl:leading-[55px]"
             >
-              <svg
-                viewBox="0 0 24 24"
-                fill="currentColor"
-                aria-hidden="true"
-                className="h-[18px] w-[18px]"
-              >
-                <path
-                  d="
-                    M10.3 3.9a2 2 0 0 1 3.4 0
-                    l8 13.7a2 2 0 0 1-1.7 3H4
-                    a2 2 0 0 1-1.7-3Z
-                  "
-                />
+              A More <span className="text-[#0ea4af]">Focused Approach</span>
+              <br className="hidden sm:block" /> to Content Marketing
+            </h2>
+          </div>
 
-                <path
-                  d="M12 8v5"
-                  fill="none"
-                  stroke="white"
-                  strokeWidth="2"
-                  strokeLinecap="round"
-                />
-
-                <circle
-                  cx="12"
-                  cy="17"
-                  r="1"
-                  fill="white"
-                />
-              </svg>
-            </div>
-
-            <h3
-              className="
-                mt-[20px]
-                font-['Arimo']
-                text-[14px] font-bold
-                leading-[1.4]
-                text-[#102329]
-              "
-            >
-              Publishing Without Strategic Connection
-            </h3>
-
-            <div
-              className="
-                mb-[26px] mt-[12px]
-                space-y-[12px]
-                text-[11px] font-normal
-                leading-[1.6]
-                text-[#66828F]
-                sm:text-[12px]
-              "
-            >
+          <div className="flex w-full flex-col gap-5">
+            <div className="flex flex-col gap-[14px] text-[14px] font-medium leading-[1.625] text-[#475569] sm:text-[15px] xl:text-[16px]">
               <p>
-                A business can publish consistently for months and still
-                struggle to generate meaningful results.
+                Effective content starts with an understanding of the business,
+                its audience, and the purpose behind each piece of
+                communication.
               </p>
-
               <p>
-                The difference usually comes down to whether the content
-                is connected to a clear audience, a real search or
-                business opportunity, and a defined role in the customer
-                journey.
+                We develop content strategies based on audience research,
+                search behaviour, competitor insights, and business priorities.
+                This helps establish consistent messaging and ensures content
+                supports wider digital marketing efforts.
               </p>
             </div>
 
             <div
-              className="
-                mt-auto flex items-start gap-[5px]
-                border-t border-[#EFF4F5]
-                pt-[17px]
-                font-['Inter']
-                text-[9px] leading-[1.5]
-                text-[#FF454D]
-              "
-            >
-              <svg
-                viewBox="0 0 16 16"
-                fill="currentColor"
-                aria-hidden="true"
-                className="mt-px h-[10px] w-[10px] shrink-0"
-              >
-                <circle
-                  cx="8"
-                  cy="8"
-                  r="7"
-                />
+              aria-hidden="true"
+              className="h-px w-full bg-[#00c9a733]"
+            />
 
-                <path
-                  d="m6 6 4 4M10 6l-4 4"
-                  fill="none"
-                  stroke="white"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                />
-              </svg>
-
-              <span>
-                Result: Low ROI, wasted effort, generic audience
-              </span>
-            </div>
-          </article>
-
-          {/* Deltaz approach */}
-          <article
-            className="
-              flex min-w-0 flex-col
-              rounded-[13px]
-              border border-[#115458]
-              bg-[linear-gradient(135deg,#0B3D42_0%,#0B5050_100%)]
-              p-6
-              text-white
-              shadow-[0_9px_14px_rgba(20,67,73,0.16)]
-              sm:p-7
-            "
-          >
-            <div
-              className="
-                flex h-[34px] w-[34px]
-                items-center justify-center
-                rounded-[10px]
-                bg-[#075E5A]
-                text-[#00D4B9]
-              "
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.9"
-                aria-hidden="true"
-                className="h-[18px] w-[18px]"
-              >
-                <circle
-                  cx="12"
-                  cy="12"
-                  r="8"
-                />
-
-                <circle
-                  cx="12"
-                  cy="12"
-                  r="4.5"
-                />
-
-                <circle
-                  cx="12"
-                  cy="12"
-                  r="1"
-                  fill="currentColor"
-                  stroke="none"
-                />
-              </svg>
-            </div>
-
-            <h3
-              className="
-                mt-[20px]
-                font-['Arimo']
-                text-[14px] font-bold
-                leading-[1.4]
-              "
-            >
-              The Deltaz Media Approach
-            </h3>
-
-            <div
-              className="
-                mb-[26px] mt-[12px]
-                space-y-[12px]
-                text-[11px] font-normal
-                leading-[1.6]
-                text-[#C0D8DA]
-                sm:text-[12px]
-              "
-            >
+            <div className="flex min-h-[84px] items-center bg-[#032c31] p-5 text-[16px] leading-[1.5] text-white sm:text-[17px] xl:text-[18px] xl:leading-[27px]">
               <p>
-                We start by understanding what your business is trying to
-                achieve, where your audience is looking for answers, and
-                what your competitors are already doing.
-              </p>
-
-              <p>
-                From there, we build a content strategy that gives every
-                important piece of content a reason to exist.
+                Our focus is on creating useful, relevant content rather than
+                increasing publishing volume without a clear objective.
               </p>
             </div>
+          </div>
+        </div>
 
-            <div
-              className="
-                mt-auto flex flex-wrap
-                items-center justify-between
-                gap-[10px]
-                border-t border-white/10
-                pt-[17px]
-                font-['Inter']
-              "
-            >
-              <span
-                className="
-                  text-[8px] font-medium
-                  uppercase text-[#00D4B9]
-                "
-              >
-                The Objective
-              </span>
-
-              <span
-                className="
-                  rounded-full
-                  bg-[#285C60]
-                  px-[10px] py-[4px]
-                  text-[9px] font-semibold
-                  leading-[1.3] text-white
-                "
-              >
-                Make Your Content Work Harder
-              </span>
-            </div>
-          </article>
+        <div className="relative mx-auto aspect-[445/442] w-full max-w-[445px] shrink-0 overflow-hidden border-2 border-[#0b85904d] lg:mx-0 lg:w-[33.87%] lg:flex-none">
+          <img
+            src={contentApproachImage}
+            alt="Content strategists reviewing marketing performance charts"
+            width="1600"
+            height="1066"
+            className="absolute left-[-29.93%] top-0 h-full w-[149.08%] max-w-none object-cover"
+          />
         </div>
       </div>
     </section>

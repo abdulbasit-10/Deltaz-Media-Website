@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import arrowIcon from "../../assets/meteor-icons_arrow-up-right (white).png";
 
 function SEOHero() {
@@ -24,13 +26,13 @@ function SEOHero() {
         </p>
 
         <div className="mt-7 flex w-full flex-col items-center justify-center gap-[10px] min-[420px]:w-auto min-[420px]:flex-row">
-          <a href="/contact" className="group inline-flex min-h-11 w-full max-w-[330px] items-center justify-center gap-2 rounded-full border border-[#0AA5B3] bg-[#0AA5B3] px-[18px] py-3 font-['Inter'] text-[12px] font-semibold text-white shadow-[0_5px_12px_rgba(10,165,179,0.20)] transition-all duration-200 hover:border-white hover:bg-[#10899A] min-[420px]:w-auto min-[420px]:max-w-none">
+          <Link to="/contact" className="group inline-flex min-h-11 w-full max-w-[330px] items-center justify-center gap-2 rounded-full border border-[#0AA5B3] bg-[#0AA5B3] px-[18px] py-3 font-['Inter'] text-[12px] font-semibold text-white shadow-[0_5px_12px_rgba(10,165,179,0.20)] transition-all duration-200 hover:border-white hover:bg-[#10899A] min-[420px]:w-auto min-[420px]:max-w-none">
             <span>Let&apos;s Build Your Growth Strategy</span>
             <img src={arrowIcon} alt="" aria-hidden="true" className="h-[15px] w-[15px] object-contain transition-transform duration-200 group-hover:translate-x-[2px] group-hover:-translate-y-[2px]" />
-          </a>
-          <a href="/#success-stories" className="inline-flex min-h-11 w-full max-w-[330px] items-center justify-center rounded-full border border-white bg-transparent px-8 py-3 font-['Inter'] text-[12px] font-bold text-white transition-all duration-200 hover:bg-[#10899A] min-[420px]:w-auto min-[420px]:max-w-none min-[420px]:min-w-[145px]">
+          </Link>
+          <Link to="/#success-stories" className="inline-flex min-h-11 w-full max-w-[330px] items-center justify-center rounded-full border border-white bg-transparent px-8 py-3 font-['Inter'] text-[12px] font-bold text-white transition-all duration-200 hover:bg-[#10899A] min-[420px]:w-auto min-[420px]:max-w-none min-[420px]:min-w-[145px]">
             See Our Work
-          </a>
+          </Link>
         </div>
       </div>
     </section>

@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import blackArrow from "../../assets/meteor-icons arrow-up-right (black).png";
 import whiteArrow from "../../assets/meteor-icons_arrow-up-right (white).png";
 
@@ -6,172 +8,71 @@ function ServicesCTA() {
     <section
       id="services-cta"
       aria-labelledby="services-cta-heading"
-      className="
-        w-full
-        bg-white
-        px-5 py-[55px]
-        sm:px-8 sm:py-[65px]
-      "
+      className="flex min-h-[616px] w-full items-center justify-center border-b border-[#20d4e3] bg-white px-6 py-12 sm:px-8 sm:py-16 lg:px-[clamp(48px,8.125vw,117px)] lg:py-[100px]"
     >
-      <div
-        className="
-          relative isolate mx-auto
-          flex min-h-[268px] w-full max-w-[800px]
-          flex-col items-center justify-center
-          overflow-hidden rounded-[24px]
-          bg-[linear-gradient(180deg,#06BEC9_0%,#00959E_50%,#006C72_100%)]
-          px-6 py-10
-          text-center text-white
-          sm:px-10 sm:py-[45px]
-        "
-      >
+      <div className="relative flex min-h-[416px] w-full max-w-[1188px] items-center justify-center overflow-hidden rounded-[24px] border border-white/30 bg-[linear-gradient(180deg,#08c2c9_0%,#00a4aa_43%,#006d70_100%)] px-6 py-12 shadow-[0_12px_28px_rgba(0,111,118,0.16)] sm:px-10 lg:rounded-[35px] lg:px-[144px] lg:py-[85px]">
         {/* Soft highlights */}
         <div
           aria-hidden="true"
-          className="
-            pointer-events-none absolute
-            -left-[90px] -top-[90px] -z-10
-            h-[250px] w-[180px]
-            rounded-full
-            bg-[#D3FFFF]/45
-            blur-[45px]
-          "
+          className="pointer-events-none absolute -left-[130px] top-[-120px] h-[360px] w-[270px] rounded-full bg-[#b9f0f1]/35 blur-[75px]"
         />
-
         <div
           aria-hidden="true"
-          className="
-            pointer-events-none absolute
-            -bottom-[125px] right-[-20px] -z-10
-            h-[180px] w-[260px]
-            rounded-full
-            bg-[#BAFFFF]/15
-            blur-[45px]
-          "
+          className="pointer-events-none absolute -bottom-[185px] left-1/2 h-[300px] w-[680px] -translate-x-1/2 rounded-full bg-[#005f66]/40 blur-[90px]"
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -bottom-[110px] -right-[100px] h-[270px] w-[330px] rounded-full bg-[#86eef0]/20 blur-[80px]"
         />
 
-        {/* Heading */}
-        <h2
-          id="services-cta-heading"
-          className="
-            max-w-[700px]
-            font-['Manrope']
-            text-[26px] font-extrabold
-            leading-[1.2] tracking-[-0.035em]
-            sm:text-[31px]
-          "
-        >
-          Not Sure What Your Business Needs?
-        </h2>
-
-        {/* Description */}
-        <p
-          className="
-            mt-[14px] max-w-[540px]
-            font-['Plus_Jakarta_Sans']
-            text-[12px] font-normal
-            leading-[1.35]
-            text-[#DBF5F5]
-          "
-        >
-          That’s okay. You don’t need to arrive with a list of services.
-          You just need to know where you want your business to go.
-          We’ll help you identify what’s working, what’s holding you back,
-          and where the biggest opportunities may be.
-        </p>
-
-        {/* Buttons */}
-        <div
-          className="
-            mt-[28px] flex w-full
-            flex-col items-center justify-center
-            gap-[10px]
-            sm:w-auto sm:flex-row
-          "
-        >
-          <a
-            href="/contact"
-            className="
-              group inline-flex min-h-[40px]
-              w-full max-w-[280px]
-              items-center justify-center gap-[8px]
-              rounded-full
-              border border-[#BDF4F5]/80
-              bg-[#8BDFE5]/55
-              px-[16px] py-[10px]
-              font-['Inter']
-              text-[12px] font-medium
-              !text-[#032D31]
-              shadow-[0_6px_18px_rgba(113,239,246,0.35)]
-              transition-all duration-200
-              hover:border-white
-              hover:bg-transparent
-              hover:!text-white
-              focus-visible:outline-2
-              focus-visible:outline-offset-4
-              focus-visible:outline-white
-              sm:w-auto sm:max-w-none
-            "
-          >
-            <span>Book Your Free Audit</span>
-
-            <span
-              className="relative h-[14px] w-[14px] shrink-0"
+        <div className="relative z-10 flex w-full max-w-[898px] flex-col items-center gap-6 text-center">
+          <div className="flex flex-col items-center gap-3">
+            <h2
+              id="services-cta-heading"
+              className="max-w-[900px] md:text-[42px]  text-[clamp(1.5rem,2.22vw,2rem)] font-bold leading-[1.16] tracking-[-0.5px] text-white"
             >
-              <img
-                src={blackArrow}
-                alt=""
-                aria-hidden="true"
-                className="
-                  absolute inset-0 h-full w-full
-                  object-contain
-                  transition-all duration-200
-                  group-hover:translate-x-[2px]
-                  group-hover:-translate-y-[2px]
-                  group-hover:opacity-0
-                "
-              />
+              Not Sure What Your Business Needs?
+            </h2>
+            {/* <p className="font-['Inter'] text-sm font-medium leading-[1.5] text-white sm:text-base">
+              That&apos;s okay.
+            </p> */}
+            <p className="max-w-[720px] font-['Inter'] text-xs font-normal leading-[1.55] text-white/85 sm:text-[16px] mt-2">
+              You don&apos;t need to arrive with a list of services. You just
+              need to know where you want your business to go. We&apos;ll help
+              you identify what&apos;s working, what&apos;s holding you back,
+              and where the biggest opportunities may be.
+            </p>
+          </div>
 
-              <img
-                src={whiteArrow}
-                alt=""
-                aria-hidden="true"
-                className="
-                  absolute inset-0 h-full w-full
-                  object-contain opacity-0
-                  transition-all duration-200
-                  group-hover:translate-x-[2px]
-                  group-hover:-translate-y-[2px]
-                  group-hover:opacity-100
-                "
-              />
-            </span>
-          </a>
+          <div className="flex w-full flex-col items-center justify-center gap-3 sm:w-auto sm:flex-row">
+            <Link
+              to="/contact"
+              className="group inline-flex min-h-[46px] w-full max-w-[320px] items-center justify-center gap-[10px] rounded-full border border-white/60 bg-[linear-gradient(263.57deg,rgba(199,240,255,0.4)_10.17%,rgba(34,179,186,0.36)_60.22%,rgba(199,240,255,0.4)_103.12%)] px-5 font-['Inter'] text-sm font-semibold !text-[#07383b] shadow-[0_4px_12px_rgba(0,76,82,0.18)] transition-colors hover:border-white hover:bg-transparent hover:!text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none sm:w-auto sm:max-w-none sm:px-[22px]"
+            >
+              <span>Book Your Free Audit</span>
+              <span className="relative h-4 w-4 shrink-0">
+                <img
+                  src={blackArrow}
+                  alt=""
+                  aria-hidden="true"
+                  className="absolute inset-0 h-full w-full object-contain transition-all duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-0 motion-reduce:transition-none"
+                />
+                <img
+                  src={whiteArrow}
+                  alt=""
+                  aria-hidden="true"
+                  className="absolute inset-0 h-full w-full object-contain opacity-0 transition-all duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:opacity-100 motion-reduce:transition-none"
+                />
+              </span>
+            </Link>
 
-          <a
-            href="/#success-stories"
-            className="
-              inline-flex min-h-[40px]
-              w-full max-w-[280px]
-              items-center justify-center
-              rounded-full
-              border border-white
-              bg-transparent
-              px-[16px] py-[10px]
-              font-['Inter']
-              text-[12px] font-bold
-              !text-white
-              transition-colors duration-200
-              hover:bg-white
-              hover:!text-[#00757C]
-              focus-visible:outline-2
-              focus-visible:outline-offset-4
-              focus-visible:outline-white
-              sm:w-auto sm:max-w-none
-            "
-          >
-            See What We’ve Achieved
-          </a>
+            <Link
+              to="/#success-stories"
+              className="inline-flex min-h-[46px] w-full max-w-[320px] items-center justify-center rounded-full border border-white bg-transparent px-5 font-['Inter'] text-sm font-semibold !text-white transition-colors hover:bg-white hover:!text-[#00757C] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none sm:w-auto sm:max-w-none sm:px-[22px]"
+            >
+              Let’s start with the bigger picture
+            </Link>
+          </div>
         </div>
       </div>
     </section>

@@ -1,330 +1,138 @@
+import { Link } from "react-router-dom";
+
+import approachOrb from "../../assets/services-authority-orb.svg";
+import approachArrow from "../../assets/services-approach-arrow.svg";
+import approachCross from "../../assets/services-approach-cross.svg";
+import developmentIcon from "../../assets/services-approach-development.svg";
+import approachDivider from "../../assets/services-approach-divider.svg";
+import labelLineLeft from "../../assets/services-approach-line-left.svg";
+import labelLineRight from "../../assets/services-approach-line-right.svg";
+
+const frictionPoints = [
+  "Slow or confusing experience.",
+  "Outdated or disconnected messaging.",
+  "Opportunities disappear quickly.",
+];
+
 function ServicesApproach() {
   return (
     <section
       id="services-approach"
       aria-labelledby="conversion-heading"
-      className="
-        relative isolate overflow-hidden
-        bg-[#EAF5F6]
-        px-5 py-12
-        font-['Plus_Jakarta_Sans']
-        text-[#12343A]
-        sm:px-8 sm:py-[60px]
-      "
+      className="relative isolate overflow-hidden bg-[#e8f4f5] px-5 py-12 sm:px-8 sm:py-16 lg:px-20 lg:py-20"
     >
-      {/* Decorative circles */}
-      <span
-        aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          left-[5%] top-[22px] -z-10
-          h-[14px] w-[14px]
-          rounded-full bg-[#56BCC1]/55
-          blur-[2px]
-        "
-      />
-
-      <span
-        aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          right-[13%] top-[55px] -z-10
-          h-[13px] w-[13px]
-          rounded-full bg-[#7DADB1]/60
-        "
-      />
-
-      <span
-        aria-hidden="true"
-        className="
-          pointer-events-none absolute
-          bottom-[28px] left-[11%] -z-10
-          h-[13px] w-[13px]
-          rounded-full bg-[#438B91]/75
-        "
-      />
-
       <div
-        className="
-          mx-auto grid w-full max-w-[850px]
-          grid-cols-1 items-center gap-7
-          rounded-[18px]
-          border border-[#BCE8EA]
-          bg-[#EDF8F9]
-          p-6
-          shadow-[0_14px_22px_rgba(20,67,73,0.18)]
-          sm:p-8
-          md:grid-cols-[1fr_0.48fr]
-          lg:gap-6 lg:p-10
-        "
+        aria-hidden="true"
+        className="pointer-events-none absolute left-[72px] top-0 -z-10 hidden h-[286px] w-[297px] lg:block"
       >
-        {/* Main content */}
-        <div
-          className="min-w-0"
-        >
-          <span
-            className="
-              inline-flex rounded-full
-              border border-[#A0E1E1]
-              bg-[#D2F1F1]
-              px-[11px] py-[4px]
-              font-['Inter']
-              text-[8px] font-semibold
-              uppercase tracking-[0.1em]
-              text-[#10484C]
-            "
-          >
-            Convert Attention
-          </span>
+        <img
+          src={approachOrb}
+          alt=""
+          className="absolute -left-[50px] -top-[50px]"
+        />
+      </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute right-[-149px] top-[534px] -z-10 hidden h-[286px] w-[297px] lg:block"
+      >
+        <img
+          src={approachOrb}
+          alt=""
+          className="absolute -left-[50px] -top-[50px]"
+        />
+      </div>
 
-          <h2
-            id="conversion-heading"
-            className="
-              mt-[13px] max-w-[450px]
-              font-['Manrope']
-              text-[26px] font-extrabold
-              leading-[1.15] tracking-[-0.035em]
-              sm:text-[29px]
-            "
-          >
-            <span
-              className="
-                bg-[linear-gradient(90deg,#007B72_0%,#0061B7_100%)]
-                bg-clip-text text-transparent
-              "
-            >
-              Because a Click Is Only the
-              <br
-                className="hidden sm:block"
-              />{" "}
-              Beginning.
-            </span>
-          </h2>
-
-          <p
-            className="
-              mt-[12px]
-              text-[12px] font-normal
-              leading-[1.65]
-              text-[#607387]
-            "
-          >
-            You’ve done the hard part. Someone found you, clicked your ad,
-            or visited your website. If your digital experience is slow,
-            confusing, outdated, or disconnected from the message that
-            brought them there, opportunities disappear quickly.
-          </p>
-
-          {/* Development detail */}
-          <div
-            className="
-              mt-[14px]
-              rounded-[13px]
-              border border-[#E0ECEF]
-              bg-white
-              p-[15px]
-            "
-          >
-            <div
-              className="flex items-center gap-[6px]"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                aria-hidden="true"
-                className="
-                  h-[16px] w-[16px]
-                  shrink-0 text-[#00B9AE]
-                "
+      <div className="mx-auto flex w-full max-w-[1024px] items-center rounded-[24px] border border-[#00bfaf33] bg-[#ebf7f7e6] px-6 py-7 shadow-[0_25px_48px_-12px_rgba(0,0,0,0.25)] backdrop-blur-[6px] sm:px-10 sm:py-9 lg:h-[497px] lg:px-[65px] lg:py-[39px]">
+        <div className="flex w-full flex-col gap-8 lg:h-[415px] lg:flex-row lg:items-center lg:gap-[30px]">
+          <div className="flex min-w-0 flex-1 flex-col items-start justify-center gap-5 lg:h-full lg:w-[423px] lg:flex-none lg:gap-6 lg:pt-px">
+            <div className="flex flex-col items-start gap-2">
+              <p className="flex items-center gap-2 font-['Inter'] text-[13px] font-medium capitalize leading-normal text-[#00666c] sm:text-[15px] lg:text-[16px]">
+                <img src={labelLineLeft} alt="" aria-hidden="true" />
+                Convert Attention
+                <img src={labelLineRight} alt="" aria-hidden="true" />
+              </p>
+              <h2
+                id="conversion-heading"
+                className="max-w-[456px] font-['Manrope'] text-[30px] font-extrabold leading-[1.2] tracking-[-0.035em] text-[#032527] sm:text-[38px] lg:w-[456px] lg:text-[44px] lg:leading-[55px] lg:tracking-[-0.9px]"
               >
-                <path
-                  d="m7 7-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"
-                />
-              </svg>
+                Because a Click Is Only the Beginning.
+              </h2>
+            </div>
 
+            <div className="flex w-full flex-col items-start gap-2 font-['Manrope'] text-[14px] leading-6 text-[#475569] sm:text-[15px] lg:w-[436px] lg:text-[16px]">
+              <p>
+                You&apos;ve done the hard part; that&apos;s why someone found
+                you.
+              </p>
+
+              <ul className="flex flex-col gap-2">
+                {frictionPoints.map((point) => (
+                  <li key={point} className="flex items-center gap-3">
+                    <img
+                      src={approachCross}
+                      alt=""
+                      aria-hidden="true"
+                      className="shrink-0"
+                    />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+
+              <p className="font-semibold">
+                We design and develop digital experiences that make the next
+                step easier.
+              </p>
+            </div>
+
+            <Link
+              to="/contact"
+              className="group inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full bg-[#022325] px-7 py-3 font-['Outfit'] text-[10px] font-bold uppercase tracking-[0.05em] !text-white shadow-[0_10px_15px_-3px_rgba(0,0,0,0.1),0_4px_6px_-4px_rgba(0,0,0,0.1)] transition-colors duration-200 hover:bg-[#07535a] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#008d98] sm:px-8 sm:text-[11px] lg:mt-[-8px] lg:px-8 lg:py-4 lg:text-[12px]"
+            >
+              <span>Explore Web &amp; App Development</span>
+              <img
+                src={approachArrow}
+                alt=""
+                aria-hidden="true"
+                className="transition-transform duration-200 group-hover:translate-x-1"
+              />
+            </Link>
+          </div>
+
+          <aside
+            aria-labelledby="development-heading"
+            className="flex min-w-0 flex-col rounded-[24px] border border-[#00bfaf4d] bg-white/90 px-6 py-7 shadow-[0_10px_40px_rgba(0,0,0,0.1)] sm:px-8 sm:py-8 lg:h-full lg:w-[442px] lg:flex-none lg:px-[41px] lg:py-[39px]"
+          >
+            <div className="flex items-center gap-2">
+              <span className="flex h-[38px] w-[38px] shrink-0 items-center justify-center rounded-[8px] bg-[#00c9a71a]">
+                <img src={developmentIcon} alt="" aria-hidden="true" />
+              </span>
               <h3
-                className="
-                  font-['Inter']
-                  text-[11px] font-bold
-                  leading-[1.4]
-                  text-[#143C41]
-                "
+                id="development-heading"
+                className="font-['Plus_Jakarta_Sans'] text-[17px] font-bold leading-6 text-[#022325] sm:text-[19px] lg:text-[20px] lg:leading-5"
               >
                 Web &amp; App Development
               </h3>
             </div>
 
-            <p
-              className="
-                mt-[8px]
-                text-[10px] font-normal
-                leading-[1.7]
-                text-[#65768B]
-              "
-            >
-              Whether you need a corporate website, e-commerce platform,
-              high-converting landing page, web application, mobile app,
-              or UI/UX support, we build around the people who will
-              actually use it—and the business objective it’s supposed
-              to support.
-            </p>
-          </div>
-
-          <a
-            href="/contact"
-            className="
-              group mt-[22px] inline-flex min-h-[36px]
-              items-center justify-center gap-[7px]
-              rounded-full
-              border border-[#17474B]
-              bg-[#032D31]
-              px-[19px] py-[10px]
-              font-['Inter']
-              text-[9px] font-bold
-              uppercase tracking-[0.02em]
-              !text-white
-              shadow-[0_4px_7px_rgba(20,67,73,0.12)]
-              transition-colors duration-200
-              hover:bg-[#07535A]
-              focus-visible:outline-2
-              focus-visible:outline-offset-4
-              focus-visible:outline-[#008D98]
-            "
-          >
-            <span>Explore Web &amp; App Development</span>
-
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
+            <img
+              src={approachDivider}
+              alt=""
               aria-hidden="true"
-              className="
-                h-[12px] w-[12px] shrink-0
-                text-[#00C5B8]
-                transition-transform duration-200
-                group-hover:translate-x-[2px]
-              "
-            >
-              <path
-                d="M5 12h14M13 6l6 6-6 6"
-              />
-            </svg>
-          </a>
+              className="my-4 h-px max-w-full"
+            />
+
+            <p className="font-['Plus_Jakarta_Sans'] text-[16px] leading-[1.7] text-[#475569] sm:text-[18px] lg:text-[20px]">
+              Whether you need a{" "}
+              <strong className="font-semibold">
+                corporate website, e-commerce platform, high-converting landing
+                page, web application, mobile app, or UI/UX support
+              </strong>
+              , we build around the people who will actually use it—and the
+              business objective it&apos;s supposed to support.
+            </p>
+          </aside>
         </div>
-
-        {/* Conversion statistics */}
-        <aside
-          aria-label="Conversion engine highlights"
-          className="
-            relative w-full max-w-[320px]
-            justify-self-center
-            rounded-[13px]
-            border border-[#087C79]
-            bg-[linear-gradient(135deg,#023638_0%,#064E4C_100%)]
-            p-[19px]
-            text-white
-            shadow-[0_9px_16px_rgba(20,67,73,0.18)]
-            md:max-w-none
-          "
-        >
-          {/* Small accent dot */}
-          <span
-            aria-hidden="true"
-            className="
-              absolute left-[29px] top-[17px]
-              h-[4px] w-[4px]
-              rounded-full bg-[#FF514B]
-            "
-          />
-
-          <p
-            className="
-              font-['Inter']
-              text-[8px] font-medium
-              uppercase tracking-[0.15em]
-              text-[#00D5C3]
-            "
-          >
-            Conversion Engine
-          </p>
-
-          <div
-            className="
-              mt-[17px]
-              border-b border-white/10
-              pb-[12px]
-            "
-          >
-            <p
-              className="
-                font-['Manrope']
-                text-[27px] font-extrabold
-                leading-none tracking-[-0.03em]
-                text-[#00D8C4]
-              "
-            >
-              99.8%
-            </p>
-
-            <p
-              className="
-                mt-[6px]
-                text-[9px] leading-[1.5]
-                text-[#A6C7C7]
-              "
-            >
-              UX Load Speed &amp; Core Web Vitals
-            </p>
-          </div>
-
-          <div
-            className="
-              mt-[15px]
-              border-b border-white/10
-              pb-[12px]
-            "
-          >
-            <p
-              className="
-                font-['Manrope']
-                text-[27px] font-extrabold
-                leading-none tracking-[-0.03em]
-                text-[#00D8C4]
-              "
-            >
-              3.2x
-            </p>
-
-            <p
-              className="
-                mt-[6px]
-                text-[9px] leading-[1.5]
-                text-[#A6C7C7]
-              "
-            >
-              Avg Lead Rate vs Standard Site
-            </p>
-          </div>
-
-          <p
-            className="
-              mt-[12px]
-              font-['Inter']
-              text-[9px] font-medium
-              leading-[1.5]
-              text-[#A5E6DF]
-            "
-          >
-            Built For Frictionless Action
-          </p>
-        </aside>
       </div>
     </section>
   );

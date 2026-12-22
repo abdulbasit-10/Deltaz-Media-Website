@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import growthIcon from "../../assets/Growth.png";
 import leadershipIcon from "../../assets/Capabilities.png";
 import funnelIcon from "../../assets/Lead Genration.png";
@@ -101,8 +103,8 @@ function ContentPerformance() {
             more business value from the content you produce.
           </p>
 
-          <a
-            href="/services/performance-marketing"
+          <Link
+            to="/services"
             className="
               mt-[20px] flex min-h-[36px]
               w-full items-center justify-center
@@ -122,7 +124,7 @@ function ContentPerformance() {
             "
           >
             Get Performance Strategy
-          </a>
+          </Link>
         </div>
 
         {/* Performance outcomes */}

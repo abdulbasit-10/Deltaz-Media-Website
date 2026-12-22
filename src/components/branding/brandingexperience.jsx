@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import touchpointsIcon from "../../assets/touchpoints.png";
 import brandConnectionIcon from "../../assets/brand connection.png";
 import resultIcon from "../../assets/result.png";
@@ -129,8 +131,8 @@ function BrandingExperience() {
               lead generation so your personal and business brands work together
               to support growth.
             </p>
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               className="
                 mt-auto pt-4 inline-flex items-center gap-1
                 font-['Inter'] text-[9px] font-bold
@@ -141,7 +143,7 @@ function BrandingExperience() {
             >
               Connect personal brand with business
               <span aria-hidden="true">→</span>
-            </a>
+            </Link>
           </article>
         </div>
       </div>

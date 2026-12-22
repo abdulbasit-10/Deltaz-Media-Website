@@ -7,5 +7,16 @@ import SocialMediaCommunity from "../components/social-media-marketing/SocialMed
 import SocialMediaProcess from "../components/social-media-marketing/SocialMediaProcess";
 import SocialMediaMeasurement from "../components/social-media-marketing/SocialMediaMeasurement";
 import SocialMediaCTA from "../components/social-media-marketing/SocialMediaCTA";
-function SocialMediaMarketing() { return <><SocialMediaHero /><SocialMediaApproach /><SocialMediaStrategy /><SocialMediaPlatforms /><SocialMediaContent /><SocialMediaCommunity /><SocialMediaProcess /><SocialMediaMeasurement /><SocialMediaCTA /></>; }
+function SocialMediaMarketing() { 
+    return <>
+    <SocialMediaHero />
+    <SocialMediaApproach />
+    <SocialMediaStrategy />
+    <SocialMediaPlatforms />
+    <SocialMediaContent />
+    <SocialMediaCommunity />
+    <SocialMediaProcess />
+    <SocialMediaMeasurement />
+    <SocialMediaCTA />
+    </>; }
 export default SocialMediaMarketing;

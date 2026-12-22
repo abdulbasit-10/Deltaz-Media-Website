@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import smeImage from "../../assets/SMEs.png";
 import scaledBusinessIcon from "../../assets/scaled business.png";
 import cohesiveMarketingIcon from "../../assets/cohesive marketing.png";
@@ -49,10 +51,10 @@ function WhoWeHelpSMEs() {
           <p className="mt-4 text-[9px] leading-[1.55] text-[#566476] sm:text-[10px]">
             Deltaz helps SMEs connect content, SEO, social media, performance marketing, lead generation, and digital experiences into a more effective growth system.
           </p>
-          <a href="/contact" className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#032D31] px-4 py-3 font-['Inter'] text-[9px] font-semibold !text-white transition-colors hover:bg-[#00D1E0] hover:!text-black">
+          <Link to="/contact" className="mt-5 inline-flex items-center gap-2 rounded-full bg-[#032D31] px-4 py-3 font-['Inter'] text-[9px] font-semibold !text-white transition-colors hover:bg-[#00D1E0] hover:!text-black">
             Grow Your Business With a Stronger Digital Strategy
             <img src={arrowIcon} alt="" className="h-[12px] w-[12px] object-contain" />
-          </a>
+          </Link>
         </div>
       </div>
     </section>

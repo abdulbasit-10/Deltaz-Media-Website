@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 function BrandingCTA() {
   return (
     <section className="bg-white px-5 py-14 font-['Plus_Jakarta_Sans'] sm:px-8 sm:py-20">
@@ -10,12 +12,12 @@ function BrandingCTA() {
           Assess your positioning, digital presence, content, and business objectives to identify where personal branding creates the most value.
         </p>
         <div className="mt-7 flex flex-col items-center justify-center gap-3 min-[440px]:flex-row">
-          <a href="/contact" className="inline-flex min-h-[39px] items-center justify-center gap-2 rounded-full border border-white/60 bg-white/25 px-5 py-3 font-['Inter'] text-[10px] font-medium text-[#062F34] shadow-[0_3px_8px_rgba(0,50,55,0.18)] transition hover:bg-white/40">
+          <Link to="/contact" className="inline-flex min-h-[39px] items-center justify-center gap-2 rounded-full border border-white/60 bg-white/25 px-5 py-3 font-['Inter'] text-[10px] font-medium text-[#062F34] shadow-[0_3px_8px_rgba(0,50,55,0.18)] transition hover:bg-white/40">
             Book Your Free Audit <span aria-hidden="true" className="text-[16px] leading-none">↗</span>
-          </a>
-          <a href="/#success-stories" className="inline-flex min-h-[39px] items-center justify-center rounded-full border border-white px-5 py-3 font-['Inter'] text-[10px] font-semibold text-white transition hover:bg-white/10">
+          </Link>
+          <Link to="/#success-stories" className="inline-flex min-h-[39px] items-center justify-center rounded-full border border-white px-5 py-3 font-['Inter'] text-[10px] font-semibold text-white transition hover:bg-white/10">
             See What We&apos;ve Achieved
-          </a>
+          </Link>
         </div>
       </div>
     </section>

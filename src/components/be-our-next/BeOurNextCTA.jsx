@@ -1,3 +1,5 @@
+import { Link } from "react-router-dom";
+
 import arrowIcon from "../../assets/meteor-icons arrow-up-right (black).png";
 
 function BeOurNextCTA() {
@@ -11,12 +13,12 @@ function BeOurNextCTA() {
         <p className="mx-auto mt-4 max-w-[460px] text-[10px] leading-[1.55] text-white sm:text-[11px]">
           If you’ve built something, learned something, challenged the status quo, or have a perspective worth sharing, we’d love to hear from you. Step in front of the camera. Bring your story. We’ll handle the rest.
         </p>
-        <a
-          href="/contact"
+        <Link
+          to="/contact"
           className="mt-6 inline-flex min-h-[34px] items-center justify-center gap-1.5 rounded-full bg-white px-5 py-2.5 font-['Inter'] text-[8px] font-bold uppercase tracking-[0.02em] !text-black transition-colors duration-200 hover:bg-[#00D1E0] hover:!text-black sm:text-[9px]"
         >
           Apply to Be Our Next Guest <img src={arrowIcon} alt="" aria-hidden="true" className="h-[11px] w-[11px] object-contain" />
-        </a>
+        </Link>
       </div>
     </section>
   );

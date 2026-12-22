@@ -1,3 +1,6 @@
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
+
 import Header from "./components/home/Header";
 import Footer from "./components/home/Footer";
 
@@ -10,9 +13,11 @@ import Branding from "./pages/Branding";
 import SEO from "./pages/SEO";
 import BeOurNext from "./pages/BeOurNext";
 import WhoWeHelp from "./pages/WhoWeHelp";
+import Contact from "./pages/Contact";
 
 function App() {
-  const pathname = window.location.pathname.replace(/\/+$/, "") || "/";
+  const { pathname, hash } = useLocation();
+  const normalizedPathname = pathname.replace(/\/+$/, "") || "/";
   const pages = {
     "/": Home,
     "/about": About,
@@ -23,8 +28,18 @@ function App() {
     "/services/seo": SEO,
     "/be-our-next": BeOurNext,
     "/who-we-help": WhoWeHelp,
+    "/contact": Contact,
   };
-  const Page = pages[pathname] || Home;
+  const Page = pages[normalizedPathname] || Home;
+
+  useEffect(() => {
+    if (!hash) {
+      window.scrollTo(0, 0);
+      return;
+    }
+
+    document.getElementById(hash.slice(1))?.scrollIntoView();
+  }, [hash, pathname]);
 
   return (
     <div
