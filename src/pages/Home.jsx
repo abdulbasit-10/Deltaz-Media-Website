@@ -2,6 +2,7 @@ import Hero from "../components/home/Hero";
 import OurProblem from "../components/home/OurProblem";
 import OurSolution from "../components/home/OurSolution";
 import Services from "../components/home/Services";
+import StrategySection from "../components/home/StrategySection";
 import HowWeWork from "../components/home/HowWeWork";
 import SuccessStories1 from "../components/home/SuccessStories1";
 import TargetAudiences from "../components/home/TargetAudiences";
@@ -17,6 +18,7 @@ function Home() {
       <OurProblem />
       <OurSolution />
       <Services />
+      <StrategySection />
       <HowWeWork />
       <TrustedBrands />
       <SuccessStories1 />

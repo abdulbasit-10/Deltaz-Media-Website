@@ -14,6 +14,9 @@ import SEO from "./pages/SEO";
 import BeOurNext from "./pages/BeOurNext";
 import WhoWeHelp from "./pages/WhoWeHelp";
 import Contact from "./pages/Contact";
+import LeadGeneration from "./pages/LeadGeneration";
+import PerformanceMarketing from "./pages/PerformanceMarketing";
+import WebDevelopment from "./pages/WebDevelopment";
 
 function App() {
   const { pathname, hash } = useLocation();
@@ -26,6 +29,9 @@ function App() {
     "/services/social-media-marketing": SocialMediaMarketing,
     "/services/branding": Branding,
     "/services/seo": SEO,
+    "/services/lead-generation": LeadGeneration,
+    "/services/performance-marketing": PerformanceMarketing,
+    "/services/web-development": WebDevelopment,
     "/be-our-next": BeOurNext,
     "/who-we-help": WhoWeHelp,
     "/contact": Contact,
