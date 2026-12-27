@@ -1,26 +1,32 @@
-import { Link } from "react-router-dom";
-
-import linkedinIcon from "../../assets/Linked in.png";
-import articleIcon from "../../assets/SEO Article.png";
-import newsletterIcon from "../../assets/Newsletter.png";
-import videoIcon from "../../assets/Videoscript.png";
-
-const contentAssets = [
+const focusAreas = [
   {
-    title: "LinkedIn Posts",
-    icon: linkedinIcon,
+    number: "01",
+    title: "Business relevance",
+    description: "Content aligned with your services, audience, and priorities.",
   },
   {
-    title: "SEO Article",
-    icon: articleIcon,
+    number: "02",
+    title: "Research-led planning",
+    description:
+      "Topics and messaging informed by search demand and audience needs.",
   },
   {
-    title: "Newsletter",
-    icon: newsletterIcon,
+    number: "03",
+    title: "Clear communication",
+    description:
+      "Content that explains your value without unnecessary complexity.",
   },
   {
-    title: "Video Script",
-    icon: videoIcon,
+    number: "04",
+    title: "Consistent brand messaging",
+    description:
+      "A recognizable voice across your website and marketing channels.",
+  },
+  {
+    number: "05",
+    title: "Practical execution",
+    description:
+      "Defined content requirements, structured workflows, and ongoing improvements where needed.",
   },
 ];
 
@@ -29,212 +35,55 @@ function ContentResearch() {
     <section
       id="content-research"
       aria-labelledby="research-heading"
-      className="
-        w-full
-        bg-[#EAF5F6]
-        px-5 py-12
-        font-['Plus_Jakarta_Sans']
-        text-[#102329]
-        sm:px-8 sm:py-[55px]
-      "
+      className="w-full bg-[#032c31] px-5 py-14 text-white sm:px-8 sm:py-16 lg:px-[80px] lg:py-20"
     >
-      <div
-        className="
-          mx-auto grid w-full max-w-[900px]
-          grid-cols-1 items-center gap-7
-          rounded-[18px]
-          border border-[#C7EDF0]
-          bg-white
-          p-6
-          shadow-[0_10px_14px_rgba(20,67,73,0.14)]
-          sm:p-8
-          md:grid-cols-[1fr_1fr]
-          md:gap-8
-        "
-      >
-        {/* Introduction */}
-        <div>
-          <p
-            className="
-              text-[9px] font-bold
-              uppercase leading-[1.5]
-              text-[#00BFA8]
-            "
-          >
-            Maximum Multi-Channel Value
-          </p>
-
-          <h2
-            id="research-heading"
-            className="
-              mt-[7px]
-              text-[25px] font-extrabold
-              leading-[1.1] tracking-[-0.035em]
-              sm:text-[28px]
-            "
-          >
-            One Idea Should Create
-            <br
-              className="hidden sm:block"
-            />{" "}
-            More Than One Asset.
-          </h2>
-
-          <div
-            className="
-              mt-[18px]
-              space-y-[17px]
-              text-[11px] font-normal
-              leading-[1.65]
-              text-[#66828F]
-              sm:text-[12px]
-            "
-          >
-            <p>
-              A founder’s interview can become a LinkedIn article,
-              several social posts, a newsletter, a video script, and
-              a website insight.
+      <div className="mx-auto flex w-full max-w-[1280px] flex-col items-center gap-[38px]">
+        <div className="flex w-full flex-col items-center gap-[34px] text-center">
+          <div className="flex max-w-[768px] flex-col items-center gap-3">
+            <p className="font-['Plus_Jakarta_Sans'] text-[21px] font-bold leading-[22px] tracking-[1.2px] text-[#00c9a7] uppercase">
+              Why Work With Deltaz Media?
             </p>
-
-            <p>
-              A research report can support SEO content, sales material,
-              social campaigns, and thought leadership. We look for
-              these opportunities so you’re not continually starting
-              from zero.
-            </p>
+            <h2
+              id="research-heading"
+              className="font-['Plus_Jakarta_Sans'] text-[clamp(2rem,4vw,3rem)] font-extrabold leading-[55px] text-white"
+            >
+              Content With a Clear Purpose.
+            </h2>
           </div>
 
-          {/* Repurposing button */}
-          <Link
-            to="/contact"
-            className="
-              group mt-[22px] inline-flex min-h-[36px]
-              items-center justify-center gap-[7px]
-              rounded-[9px]
-              border border-[#123D43]
-              bg-[#032D31]
-              px-[16px] py-[10px]
-              font-['Arimo']
-              text-[11px] font-bold
-              !text-white
-              transition-colors duration-200
-              hover:bg-[#07535A]
-              focus-visible:outline-2
-              focus-visible:outline-offset-4
-              focus-visible:outline-[#00BFA8]
-            "
-          >
-            <span>Explore Content Repurposing</span>
-
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.8"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-              className="
-                h-[13px] w-[13px] shrink-0
-                text-[#00CAB5]
-                transition-transform duration-200
-                group-hover:translate-x-[2px]
-              "
-            >
-              <path
-                d="M5 12h14M13 6l6 6-6 6"
-              />
-            </svg>
-          </Link>
+          <div className="flex max-w-[1216px] flex-col items-center gap-[14px] text-[#d1d5db]">
+            <p className="font-['Plus_Jakarta_Sans'] text-[16px] leading-[24px]">
+              We approach content marketing as part of a wider business and digital marketing strategy.
+            </p>
+            <p className="max-w-[758px] font-['Plus_Jakarta_Sans'] text-[15px] leading-[24px]">
+              Our work connects research, SEO, brand messaging, and content development to help businesses maintain a consistent presence across relevant channels.
+            </p>
+          </div>
         </div>
 
-        {/* Content repurposing diagram */}
-        <div
-          className="
-            rounded-[13px]
-            bg-[#06272E]
-            p-[18px]
-            text-white
-          "
-        >
-          <h3
-            className="
-              border-b border-white/10
-              pb-[16px]
-              text-center
-              font-['Cousine']
-              text-[9px] font-normal
-              uppercase leading-[1.5]
-              tracking-[0.6px]
-              text-[#00D1B8]
-            "
-          >
-            1 Core Insight / Key Interview
+        <div className="flex w-full flex-col gap-6">
+          <h3 className="font-['Plus_Jakarta_Sans'] text-[24px] font-bold leading-[32.4px] text-white">
+            We focus on:
           </h3>
 
-          <div
-            className="
-              mt-[16px] grid grid-cols-2
-              gap-x-[8px] gap-y-[14px]
-            "
-          >
-            {contentAssets.map((asset) => (
-              <div
-                key={asset.title}
-                className="
-                  flex min-h-[52px] min-w-0
-                  flex-col items-center justify-center
-                  gap-[6px]
-                  rounded-[7px]
-                  border border-[#29454B]
-                  bg-[#132F36]
-                  px-2 py-[9px]
-                "
+          <div className="grid w-full grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-6">
+            {focusAreas.map((area, index) => (
+              <article
+                key={area.number}
+                className={`min-h-[207px] rounded-[16px] border border-white/10 bg-[#05484a] px-[25px] py-[25px] md:col-span-1 lg:col-span-2 ${index === 3 ? "lg:col-start-2" : ""}`}
               >
-                <span
-                  aria-hidden="true"
-                  className="
-                    block h-[16px] w-[16px]
-                    bg-[#00C9B2]
-                  "
-                  style={{
-                    WebkitMaskImage: `url("${asset.icon}")`,
-                    WebkitMaskRepeat: "no-repeat",
-                    WebkitMaskPosition: "center",
-                    WebkitMaskSize: "contain",
-                    maskImage: `url("${asset.icon}")`,
-                    maskRepeat: "no-repeat",
-                    maskPosition: "center",
-                    maskSize: "contain",
-                  }}
-                />
-
-                <p
-                  className="
-                    text-center
-                    text-[9px] font-semibold
-                    leading-[1.4]
-                    text-white
-                  "
-                >
-                  {asset.title}
+                <p className="font-['Plus_Jakarta_Sans'] text-[30px] font-extrabold leading-[36px] text-[#00c9a7]">
+                  {area.number}
                 </p>
-              </div>
+                <h4 className="mt-3 font-['Arimo'] text-[24px] font-bold leading-[32.4px] text-white">
+                  {area.title}
+                </h4>
+                <p className="mt-1 font-['Plus_Jakarta_Sans'] text-[16px] leading-[24px] text-[#d1d5db]">
+                  {area.description}
+                </p>
+              </article>
             ))}
           </div>
-
-          <p
-            className="
-              mt-[27px]
-              text-center
-              text-[8px] font-normal italic
-              leading-[1.6]
-              text-[#93A8B0]
-            "
-          >
-            Consistent brand message • Greater efficiency • Higher asset
-            yield
-          </p>
         </div>
       </div>
     </section>

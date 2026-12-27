@@ -19,9 +19,9 @@ const serviceLinks = [
   { label: "Personal Branding", href: "/services/branding" },
   { label: "Social Media Marketing", href: "/services/social-media-marketing" },
   { label: "SEO", href: "/services/seo" },
-  { label: "Lead Generation", href: "/services" },
-  { label: "Performance Marketing", href: "/services" },
-  { label: "Website Development", href: "/services" },
+  { label: "Lead Generation", href: "/services/lead-generation" },
+  { label: "Performance Marketing", href: "/services/performance-marketing" },
+  { label: "Website Development", href: "/services/web-development" },
 ];
 
 function Header() {
@@ -135,7 +135,7 @@ function Header() {
                   </svg>
                 </Link>
 
-                <div className="invisible absolute left-0 top-full z-50 w-[293px] pt-2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+                <div className="invisible absolute -left-36 top-full z-50 w-[273px] pt-2 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
                   <ul className="rounded-[16px] bg-white p-3 shadow-[0_12px_32px_rgba(0,0,0,0.18)]">
                     {serviceLinks.map((link) => (
                       <li key={link.label}>

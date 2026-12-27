@@ -5,16 +5,18 @@ import Header from "./components/home/Header";
 import Footer from "./components/home/Footer";
 
 import Home from "./pages/Home";
-
-const About = lazy(() => import("./pages/About"));
-const Services = lazy(() => import("./pages/Services"));
-const ContentMarketing = lazy(() => import("./pages/ContentMarketing"));
-const SocialMediaMarketing = lazy(() => import("./pages/SocialMediaMarketing"));
-const Branding = lazy(() => import("./pages/Branding"));
-const SEO = lazy(() => import("./pages/SEO"));
-const BeOurNext = lazy(() => import("./pages/BeOurNext"));
-const WhoWeHelp = lazy(() => import("./pages/WhoWeHelp"));
-const Contact = lazy(() => import("./pages/Contact"));
+import About from "./pages/About";
+import Services from "./pages/Services";
+import ContentMarketing from "./pages/ContentMarketing";
+import SocialMediaMarketing from "./pages/SocialMediaMarketing";
+import Branding from "./pages/Branding";
+import SEO from "./pages/SEO";
+import BeOurNext from "./pages/BeOurNext";
+import WhoWeHelp from "./pages/WhoWeHelp";
+import Contact from "./pages/Contact";
+import LeadGeneration from "./pages/LeadGeneration";
+import PerformanceMarketing from "./pages/PerformanceMarketing";
+import WebDevelopment from "./pages/WebDevelopment";
 
 function App() {
   const { pathname, hash } = useLocation();
@@ -27,6 +29,9 @@ function App() {
     "/services/social-media-marketing": SocialMediaMarketing,
     "/services/branding": Branding,
     "/services/seo": SEO,
+    "/services/lead-generation": LeadGeneration,
+    "/services/performance-marketing": PerformanceMarketing,
+    "/services/web-development": WebDevelopment,
     "/be-our-next": BeOurNext,
     "/who-we-help": WhoWeHelp,
     "/contact": Contact,
