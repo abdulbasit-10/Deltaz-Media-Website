@@ -13,13 +13,13 @@ function Hero() {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="relative isolate min-h-[721px] w-full overflow-hidden bg-[#032c31] text-white"
+      className="relative isolate flex min-h-[min(721px,calc(100svh-69px))] w-full items-center overflow-hidden bg-[#032c31] py-16 text-white"
     >
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10">
         <img
           src={heroBackground}
           alt=""
-          className="absolute inset-0 h-full pt-4 w-full object-cover opacity-50"
+          className="absolute inset-0 h-full w-full object-cover object-center opacity-50"
         />
         <div className="absolute inset-0 bg-[linear-gradient(to_bottom,rgba(3,44,49,0.96),rgba(3,44,49,0.82)_50%,rgba(3,44,49,0.45))]" />
       </div>
@@ -33,7 +33,7 @@ function Hero() {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[72.4%] top-[429px] -z-10 h-[369px] w-[398px]"
+        className="pointer-events-none absolute left-[72.4%] bottom-[-77px] -z-10 h-[369px] w-[398px]"
       >
         <div className="absolute inset-[-40.65%_-37.69%]">
           <img src={rightOrb} alt="" className="block " />
@@ -42,7 +42,7 @@ function Hero() {
 
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute left-[80px] top-[calc(50%-261.61px)] -z-10 -translate-y-1/2 opacity-[0.46]"
+        className="pointer-events-none absolute left-[6%] top-[6%] -z-10 opacity-[0.46]"
       >
         <div className="grid grid-cols-6 gap-x-[14px] gap-y-[12px]">
           {dotRows.map((row) =>
@@ -56,7 +56,7 @@ function Hero() {
         </div>
       </div>
 
-      <div className="mx-auto flex w-full max-w-[1030px] flex-col items-center px-5 pt-[clamp(132px,25.4vw,183px)] text-center">
+      <div className="mx-auto flex w-full max-w-[1030px] flex-col items-center px-5 text-center">
         <div className="flex w-full flex-col items-center gap-[38px]">
           <div className="flex w-full flex-col items-center gap-[18px]">
             <h1
