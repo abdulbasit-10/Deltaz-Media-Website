@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 function FAQSection({ title = "Frequently Asked Questions", items }) {
-  const [openIndex, setOpenIndex] = useState(0);
+  const [openIndex, setOpenIndex] = useState(false);
 
   return (
     <section
@@ -26,8 +26,8 @@ function FAQSection({ title = "Frequently Asked Questions", items }) {
                   type="button"
                   aria-expanded={isOpen}
                   onClick={() => setOpenIndex(isOpen ? -1 : index)}
-                  className={`flex w-full items-center justify-between gap-5 px-0 py-5 text-left sm:px-7 sm:py-6 lg:h-[100px] lg:px-7 lg:py-5 ${
-                    isOpen ? "rounded-[16px] bg-[#032c31] px-5 text-white sm:px-7" : "text-[#04342c]"
+                  className={`flex w-full items-center justify-between rounded-t-2xl  gap-5 px-0 py-5 text-left sm:px-7 sm:py-6 lg:h-[80px] lg:px-7 lg:py-2 ${
+                    isOpen ? " bg-[#032c31] px-5 text-white sm:px-7" : "text-[#04342c]"
                   }`}
                 >
                   <span className="font-['Plus_Jakarta_Sans'] text-[18px] font-bold leading-[28px] sm:text-[20px] lg:text-[24px] lg:leading-[35px]">
@@ -54,7 +54,7 @@ function FAQSection({ title = "Frequently Asked Questions", items }) {
                 )}
 
                 {index < items.length - 1 && (
-                  <div className="h-px w-full bg-[#b8d3d6]" />
+                  <div className="h-px w-full bg-[#00C9A74D]" />
                 )}
               </div>
             );
