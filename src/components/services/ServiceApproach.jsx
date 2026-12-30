@@ -83,14 +83,33 @@
 
 
 
+const imageShapes = {
+  // current look
+  rect: {
+    wrapper: "",
+    image: "aspect-[445/442] border-2 border-[#0b85904d]",
+    outline: null,
+  },
+  // arched image with an offset outline behind it
+  arch: {
+    wrapper: "pb-[22px] pr-[22px]",
+    image: "aspect-[377/345] rounded-t-[172px] rounded-b-[24px]",
+    outline:
+      "left-[18px] top-[18px] h-[calc(100%+4px)] w-[calc(100%+4px)] rounded-t-[162px] rounded-b-[24px] border-2 border-[#0b8590] opacity-40",
+  },
+};
+
 function ServiceApproach({
   id,
-  heading,            // JSX or string, e.g. <>A More <span className="text-[#0ea4af]">Focused Approach</span></>
-  paragraphs = [],    // array of strings
-  highlight,          // text for the dark box (optional)
+  heading,
+  lead,               // optional bold intro paragraph (string)
+  paragraphs = [],
+  highlight,
   image,
   imageAlt = "",
-  imageClassName = "h-full w-full object-cover", // per-image crop/position
+  imageClassName = "h-full w-full object-cover",
+  imageShape = "rect",   // "rect" | "arch"
+  imageOverlay,          // optional JSX over the image
   className = "",
 }) {
   return (
@@ -130,6 +149,16 @@ function ServiceApproach({
           </div>
 
           <div className="flex w-full flex-col gap-5">
+            {lead && (
+              <p className="text-[15px] font-bold leading-[1.6] text-[#475569] sm:text-[16px] xl:text-[18px]">
+                {lead}
+              </p>
+            )}
+
+            {lead && paragraphs.length > 0 && (
+              <div aria-hidden="true" className="h-px w-full bg-[#00c9a733]" />
+            )}
+
             {paragraphs.length > 0 && (
               <div className="flex flex-col gap-[14px] text-[14px] font-medium leading-[1.625] text-[#475569] sm:text-[15px] xl:text-[16px]">
                 {paragraphs.map((text, index) => (
@@ -140,10 +169,7 @@ function ServiceApproach({
 
             {highlight && (
               <>
-                <div
-                  aria-hidden="true"
-                  className="h-px w-full bg-[#00c9a733]"
-                />
+                <div aria-hidden="true" className="h-px w-full bg-[#00c9a733]" />
                 <div className="flex min-h-[84px] items-center bg-[#032c31] p-5 text-[16px] leading-[1.5] text-white sm:text-[17px] xl:text-[18px] xl:leading-[27px]">
                   <p>{highlight}</p>
                 </div>
@@ -152,15 +178,29 @@ function ServiceApproach({
           </div>
         </div>
 
-        {/* Right: image */}
-        <div className="relative mx-auto aspect-[445/442] w-full max-w-[445px] shrink-0 overflow-hidden border-2 border-[#0b85904d] lg:mx-0 lg:w-[33.87%] lg:flex-none">
-          <img
-            src={image}
-            alt={imageAlt}
-            loading="lazy"
-            className={`absolute ${imageClassName}`}
-          />
-        </div>
+  
+       {/* Right: image */}
+<div className="relative mx-auto w-full max-w-[445px] shrink-0 lg:mx-0 lg:w-[33.87%] lg:flex-none">
+  <div className={`relative ${imageShapes[imageShape].wrapper}`}>
+    {imageShapes[imageShape].outline && (
+      <div
+        aria-hidden="true"
+        className={`pointer-events-none absolute ${imageShapes[imageShape].outline}`}
+      />
+    )}
+
+    <div className={`relative overflow-hidden ${imageShapes[imageShape].image}`}>
+      <img
+        src={image}
+        alt={imageAlt}
+        loading="lazy"
+        className={`absolute ${imageClassName}`}
+      />
+    </div>
+
+    {imageOverlay}
+  </div>
+</div>
       </div>
     </section>
   );

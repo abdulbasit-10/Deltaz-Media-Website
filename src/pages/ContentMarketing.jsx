@@ -3,14 +3,20 @@ import contentHeroImage from "../assets/content-hero-shape.jpg";
 import ServiceApproach from "../components/services/ServiceApproach";
 import contentApproachImage from "../assets/content-approach-image.jpg";
 import ServiceCards from "../components/services/ServiceCards";
-import ContentResearch from "../components/content-marketing/ContentResearch";
-import ContentMethodology from "../components/content-marketing/ContentMethodology";
-import ContentPerformance from "../components/content-marketing/ContentPerformance";
-import ContentAdvantage from "../components/content-marketing/ContentAdvantage";
-import ContentCTA from "../components/content-marketing/ContentCTA";
+// import ContentMethodology from "../components/content-marketing/ContentMethodology";
+// import ContentPerformance from "../components/content-marketing/ContentPerformance";
 import FAQSection from "../components/services/FAQSection";
 import { contentMarketingServiceCards } from "../data/serviceCardSections";
-import HowWeWork from "../components/home/HowWeWork";
+import ProcessSteps from "../components/common/ProcessSteps";
+import FocusAreas from "../components/common/FocusAreas";
+import CTACard from "../components/common/CTACard";
+
+const steps = [
+  { number: "01", title: "Research & Discovery", description: "We review your business, target audience, existing content, competitors, and marketing objectives." },
+  { number: "02", title: "Content Strategy", description: "We identify relevant topics, keywords, formats, and distribution channels to develop a practical content plan." }, // emphasis is optional
+  { number: "03", title: "Content Development", description: "We research, write, edit, and refine content according to your brand guidelines and communication requirements."},
+  { number: "04", title: "Review & Optimize", description: "We assess relevant performance indicators and recommend improvements based on content objectives and available data."},
+];
 
 const contentMarketingFAQs = [
   {
@@ -34,6 +40,35 @@ const contentMarketingFAQs = [
       "Yes. Useful content attracts relevant prospects, demonstrates expertise, addresses buying objections, and moves audiences toward enquiries, calls, or sales conversations.",
   },
 ];
+const focusAreas = [
+  {
+    number: "01",
+    title: "Business relevance",
+    description: "Content aligned with your services, audience, and priorities.",
+  },
+  {
+    number: "02",
+    title: "Research-led planning",
+    description: "Topics and messaging informed by search demand and audience needs.",
+  },
+  {
+    number: "03",
+    title: "Clear communication",
+    description: "Content that explains your value without unnecessary complexity.",
+  },
+  {
+    number: "04",
+    title: "Consistent brand messaging",
+    description: "A recognizable voice across your website and marketing channels.",
+  },
+  {
+    number: "05",
+    title: "Practical execution",
+    description:
+      "Defined content requirements, structured workflows, and ongoing improvements where needed.",
+  },
+];
+
 
 function ContentMarketing() {
   return (
@@ -72,13 +107,37 @@ function ContentMarketing() {
       imageClassName="left-[-29.93%] top-0 h-full w-[149.08%] max-w-none object-cover"
     />
       <ServiceCards {...contentMarketingServiceCards} />
-      {/* <ContentMethodology /> */}
-      <HowWeWork />
-      <ContentResearch />
+      <ProcessSteps
+      id="our-process"
+      heading="HOW WE WORK"
+      intro="A Clear Process From Planning to Execution."
+      steps={steps}
+    />
+      
+
+    <FocusAreas
+      id="content-research"
+      eyebrow="Why Work With Deltaz Media?"
+      heading="Content With a Clear Purpose."
+      paragraphs={[
+        "We approach content marketing as part of a wider business and digital marketing strategy.",
+        "Our work connects research, SEO, brand messaging, and content development to help businesses maintain a consistent presence across relevant channels.",
+      ]}
+      items={focusAreas}
+    />
       <FAQSection items={contentMarketingFAQs} />
-      {/* <ContentPerformance /> */}
-      {/* <ContentAdvantage /> */}
-      <ContentCTA />
+                  <CTACard
+        id="content-marketing-cta"
+        heading="Let's Build a More Focused Content Strategy."
+        // subheading="That's okay."
+        paragraphs={["Whether you need SEO content, website copywriting, thought leadership, or ongoing content support, Deltaz Media can help you plan and develop content aligned with your business requirements."]}
+        buttons={[
+          { label: "Discuss Your  Content Requirements", href: "/contact" },
+          // { label: "See What We've Achieved", href: "/#success-stories" },
+        ]}
+          headingSize="text-[22px] sm:text-[46px]"
+          paragraphSize="text-sm sm:text-base"
+      />
     </>
   );
 }
