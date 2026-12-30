@@ -10,7 +10,15 @@ import ContentAdvantage from "../components/content-marketing/ContentAdvantage";
 import ContentCTA from "../components/content-marketing/ContentCTA";
 import FAQSection from "../components/services/FAQSection";
 import { contentMarketingServiceCards } from "../data/serviceCardSections";
-import HowWeWork from "../components/home/HowWeWork";
+// import HowWeWork from "../components/home/HowWeWork";
+import ProcessSteps from "../components/common/ProcessSteps";
+
+const steps = [
+  { number: "01", title: "Research & Discovery", description: "We review your business, target audience, existing content, competitors, and marketing objectives." },
+  { number: "02", title: "Content Strategy", description: "We identify relevant topics, keywords, formats, and distribution channels to develop a practical content plan." }, // emphasis is optional
+  { number: "03", title: "Content Development", description: "We research, write, edit, and refine content according to your brand guidelines and communication requirements."},
+  { number: "04", title: "Review & Optimize", description: "We assess relevant performance indicators and recommend improvements based on content objectives and available data."},
+];
 
 const contentMarketingFAQs = [
   {
@@ -73,7 +81,13 @@ function ContentMarketing() {
     />
       <ServiceCards {...contentMarketingServiceCards} />
       {/* <ContentMethodology /> */}
-      <HowWeWork />
+      {/* <HowWeWork /> */}
+      <ProcessSteps
+      id="our-process"
+      heading="HOW WE WORK"
+      intro="A Clear Process From Planning to Execution."
+      steps={steps}
+    />
       <ContentResearch />
       <FAQSection items={contentMarketingFAQs} />
       {/* <ContentPerformance /> */}

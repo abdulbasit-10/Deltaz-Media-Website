@@ -8,6 +8,8 @@ import SEOMethodology from "../components/seo/SEOMethodology";
 import SEOImpact from "../components/seo/SEOImpact";
 import SEOCTA from "../components/seo/SEOCTA";
 import { seoServiceCards } from "../data/serviceCardSections";
+import ServiceApproach from "../components/services/ServiceApproach";
+import contentApproachImage from "../assets/image4.png";
 
 function SEO() {
   return (
@@ -31,6 +33,25 @@ function SEO() {
         visualLabelSecondary="Higher"
         headingId="seo-hero-heading"
       />
+        <ServiceApproach
+      id="content-approach"
+      heading={
+        <>
+          <span className="text-[#0ea4af]"> SEO Built </span>
+           Around Relevant 
+  <br className="hidden sm:block" />
+           Search Demand
+        </>
+      }
+      paragraphs={[
+        "Effective SEO involves more than improving keyword positions. It requires understanding what your potential customers search for, the information they expect to find, and how your website compares with competing results.",
+        "We evaluate your current search visibility, website structure, competitors, and content to identify areas that need improvement.",
+      ]}
+      highlight="Our SEO strategy prioritizes relevant search intent, technical accessibility, and content quality rather than pursuing traffic without a clear business purpose."
+      image={contentApproachImage}
+      imageAlt="Content strategists reviewing marketing performance charts"
+      imageClassName="left-[-29.93%] top-0 h-full w-[149.08%] max-w-none object-cover"
+    />
       <ServiceCards {...seoServiceCards} />
       <SEODiagnostic />
       <SEOEcosystem />

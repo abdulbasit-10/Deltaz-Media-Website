@@ -9,6 +9,12 @@ import SocialMediaCommunity from "../components/social-media-marketing/SocialMed
 import SocialMediaProcess from "../components/social-media-marketing/SocialMediaProcess";
 import SocialMediaMeasurement from "../components/social-media-marketing/SocialMediaMeasurement";
 import SocialMediaCTA from "../components/social-media-marketing/SocialMediaCTA";
+
+import ServiceApproach from "../components/services/ServiceApproach";
+import contentApproachImage from "../assets/image4.png";
+import ServiceCards from "../components/services/ServiceCards";
+import { socialMediaMarketingServiceCards } from "../data/serviceCardSections";
+
 function SocialMediaMarketing() { 
     return <>
     <SubpageHero
@@ -30,7 +36,26 @@ function SocialMediaMarketing() {
       visualLabelSecondary="Be Followed."
       headingId="social-media-hero-heading"
     />
-    <SocialMediaApproach />
+    {/* <SocialMediaApproach /> */}
+          <ServiceApproach
+      id="content-approach"
+      heading={
+        <>
+           Social Media Marketing  <br className="hidden sm:block" />
+With a
+          <span className="text-[#0ea4af]"> Clear Direction</span>
+        </>
+      }
+      paragraphs={[
+        "A consistent social media presence requires more than a regular publishing schedule. Content, messaging, platform selection, and audience engagement need to reflect the business behind the brand.",
+        "We develop social media strategies based on audience research, competitor activity, brand positioning, and marketing priorities.",
+      ]}
+      highlight="Our work connects social media with your wider content marketing and digital strategy to maintain consistent messaging across relevant channels."
+      image={contentApproachImage}
+      imageAlt="Content strategists reviewing marketing performance charts"
+      imageClassName="left-[-29.93%] top-0 h-full w-[149.08%] max-w-none object-cover"
+    />
+    <ServiceCards {...socialMediaMarketingServiceCards} />
     <SocialMediaStrategy />
     <SocialMediaPlatforms />
     <SocialMediaContent />

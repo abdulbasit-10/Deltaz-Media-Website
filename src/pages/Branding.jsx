@@ -9,6 +9,8 @@ import BrandingDeltaz from "../components/branding/BrandingDeltaz";
 import BrandingCTA from "../components/branding/BrandingCTA";
 import ServiceApproach from "../components/services/ServiceApproach";
 import contentApproachImage from "../assets/image4.png";
+import ServiceCards from "../components/services/ServiceCards";
+import { personalBrandingServiceCards } from "../data/serviceCardSections";
 function Branding() {
   return (
     <>
@@ -47,6 +49,7 @@ function Branding() {
       imageAlt="Content strategists reviewing marketing performance charts"
       imageClassName="left-[-29.93%] top-0 h-full w-[149.08%] max-w-none object-cover"
     />
+      <ServiceCards {...personalBrandingServiceCards} />
       {/* <BrandingExperience /> */}
       <BrandingServices />
       <BrandingThoughtLeadership />
