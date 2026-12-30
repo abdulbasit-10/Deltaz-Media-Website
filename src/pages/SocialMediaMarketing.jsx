@@ -1,14 +1,6 @@
 import SubpageHero from "../components/services/SubpageHero";
 import socialMediaHeroLeft from "../assets/social-media-hero-phone-left.png";
 import socialMediaHeroRight from "../assets/social-media-hero-phone-right.png";
-import SocialMediaApproach from "../components/social-media-marketing/SocialMediaApproach";
-import SocialMediaStrategy from "../components/social-media-marketing/SocialMediaStrategy";
-import SocialMediaPlatforms from "../components/social-media-marketing/SocialMediaPlatforms";
-import SocialMediaContent from "../components/social-media-marketing/SocialMediaContent";
-import SocialMediaCommunity from "../components/social-media-marketing/SocialMediaCommunity";
-import SocialMediaProcess from "../components/social-media-marketing/SocialMediaProcess";
-import SocialMediaMeasurement from "../components/social-media-marketing/SocialMediaMeasurement";
-import SocialMediaCTA from "../components/social-media-marketing/SocialMediaCTA";
 
 import ServiceApproach from "../components/services/ServiceApproach";
 import contentApproachImage from "../assets/image4.png";
@@ -149,15 +141,8 @@ function SocialMediaMarketing() {
       imageAlt="Content strategists reviewing marketing performance charts"
       imageClassName="left-[-29.93%] top-0 h-full w-[149.08%] max-w-none object-cover"
     />
-    {/* <SocialMediaApproach /> */}
     <ServiceCards {...socialMediaMarketingServiceCards} />
-    {/* <SocialMediaStrategy />
-    <SocialMediaPlatforms />
-    <SocialMediaContent />
-    <SocialMediaCommunity />
-    <SocialMediaProcess />
-    <SocialMediaMeasurement /> */}
-
+   
     <ProcessFlow
       id="social-media-process-flow"
       heading="Our Social Media Process"
@@ -194,7 +179,7 @@ function SocialMediaMarketing() {
   imageOverlay={<LocationChips />}
 />
     <FAQSection items={socialMediaMarketingFAQs} />
-    {/* <SocialMediaCTA /> */}
+   
       <CTACard
         id="social-media-cta"
         heading="Build a More Consistent Social Media Presence."

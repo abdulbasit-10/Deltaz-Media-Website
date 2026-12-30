@@ -1,13 +1,6 @@
 import SubpageHero from "../components/services/SubpageHero";
 import personalBrandImage from "../assets/personal-branding-hero.png";
 import dubaiImage from "../assets/div.png";
-import BrandingExperience from "../components/branding/brandingexperience";
-import BrandingServices from "../components/branding/BrandingServices";
-import BrandingThoughtLeadership from "../components/branding/BrandingThoughtLeadership";
-import BrandingMethodology from "../components/branding/BrandingMethodology";
-import BrandingWhy from "../components/branding/BrandingWhy";
-import BrandingDeltaz from "../components/branding/BrandingDeltaz";
-import BrandingCTA from "../components/branding/BrandingCTA";
 import ServiceApproach from "../components/services/ServiceApproach";
 import contentApproachImage from "../assets/image4.png";
 import ServiceCards from "../components/services/ServiceCards";
@@ -127,7 +120,6 @@ function Branding() {
         visualStatus="Now Recording"
         headingId="personal-branding-hero-heading"
       />
-
       <ServiceApproach
       id="content-approach"
       heading={
@@ -146,12 +138,7 @@ function Branding() {
       imageClassName="left-[-29.93%] top-0 h-full w-[149.08%] max-w-none object-cover"
     />
       <ServiceCards {...personalBrandingServiceCards} />
-      {/* <BrandingExperience /> */}
-      {/* <BrandingServices /> */}
-      {/* <BrandingThoughtLeadership /> */}
-      {/* <BrandingMethodology /> */}
-      {/* <BrandingWhy />
-      <BrandingDeltaz /> */}
+    
      <ProcessFlow
       id="branding-process"
       heading="Our Approach to Personal Branding"
